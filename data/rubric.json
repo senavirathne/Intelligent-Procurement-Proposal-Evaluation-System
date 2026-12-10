@@ -94,7 +94,11 @@
         "kitchen photographs",
         "self declaration",
         "kitchen ownership",
-        "preparation kitchen"
+        "preparation kitchen",
+        "shared kitchen",
+        "rented kitchen",
+        "leased kitchen",
+        "own a kitchen"
       ],
       "checks": [
         {
@@ -111,7 +115,8 @@
         },
         {
           "label": "Kitchen photographs",
-          "pattern": "photo(?:graph)?(?:s|graphic)?\\b|photographic"
+          "pattern": "photo(?:graph)?(?:s|graphic)?\\b|photographic",
+          "exclude": "can be requested|available on request|will be supplied later|to follow"
         }
       ],
       "adverse": [
@@ -256,12 +261,12 @@
       ],
       "checks": [
         {
-          "label": "Order commitment",
-          "pattern": "(?:accept|confirm|dispatch|deliver|fulfil|book|order|service|call.off).{0,80}(?:notice|order|next day|hours?|days?)|(?:notice|next day).{0,65}(?:accept|order|dispatch|service)"
+          "label": "Stated ordering commitment",
+          "pattern": "(?:accept|confirm|dispatch|deliver|fulfil|book|order|service|call.off).{0,80}(?:notice|order|next day|hours?|days?)|(?:notice|next day).{0,65}(?:accept|order|dispatch|service)|(?:we require|we accept|at least).{0,25}(?:days?|hours?).{0,12}notice"
         },
         {
           "label": "One day or faster",
-          "pattern": "\\b(?:1|a) (?:calendar )?day.{0,25}(?:notice|ahead|before|lead)|\\b24[ -]hours?|next[ -]day|(?:day before|previous day|preceding day)|\\b(?:12|18)[ -]hours?"
+          "pattern": "\\b(?:1|a) (?:calendar )?days?.{0,15}notice|\\b(?:12|18|24)[ -]hours?|next day (?:delivery|service)|(?:orders?|bookings?).{0,28}(?:day before|previous day)"
         }
       ],
       "adverse": [
@@ -372,7 +377,8 @@
         },
         {
           "label": "Eligible bank instrument",
-          "pattern": "(?=.*(?:bank draft|bank guarantee|bid guarantee|bid bond))(?=.*licensed commercial bank)(?=.*(?:sri lanka|colombo))"
+          "pattern": "(?=.*(?:bank draft|bank guarantee|bid guarantee|bid bond))(?=.*licensed commercial bank)(?=.*(?:sri lanka|colombo))",
+          "scope": "passage"
         },
         {
           "label": "Payable to CBSL",
@@ -443,6 +449,10 @@
         "billing cycle"
       ],
       "checks": [
+        {
+          "label": "Traceable to a programme",
+          "pattern": "(?:event|programme|booking) reference|(?:each|per|every) (?:training )?(?:programme|event)|programme.specific"
+        },
         {
           "label": "Programme-specific invoice",
           "pattern": "(?:each|per|every|individual|separate|single|by) (?:training )?(?:programme|program|event)|(?:programme|program|event).{0,20}(?:wise|specific|by.programme)|(?:invoice|bill).{0,15}(?:per|by) (?:programme|event)"

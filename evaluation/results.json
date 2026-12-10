@@ -1,0 +1,62 @@
+{
+  "queries": 36,
+  "positiveQueries": 30,
+  "emptyQueries": 6,
+  "retrieval": {
+    "bm25": {
+      "precisionAt3": 0.3444,
+      "recallAt3": 0.95,
+      "MAP": 0.9605,
+      "nDCGAt3": 0.9616
+    },
+    "hybrid": {
+      "precisionAt3": 0.3444,
+      "recallAt3": 0.95,
+      "MAP": 0.9605,
+      "nDCGAt3": 0.9616
+    }
+  },
+  "accuracy": 1,
+  "macroF1": 1,
+  "confusion": {
+    "full": {
+      "full": 17,
+      "partial": 0,
+      "absent": 0
+    },
+    "partial": {
+      "full": 0,
+      "partial": 13,
+      "absent": 0
+    },
+    "absent": {
+      "full": 0,
+      "partial": 0,
+      "absent": 6
+    }
+  },
+  "scoreMAE": 0,
+  "concordantPairs": 3,
+  "totalPairs": 3,
+  "ranks": [
+    {
+      "id": "saffron",
+      "bid": "Saffron Table",
+      "predicted": 96,
+      "reference": 96
+    },
+    {
+      "id": "palmyra",
+      "bid": "Palmyra Kitchens",
+      "predicted": 70,
+      "reference": 70
+    },
+    {
+      "id": "ember",
+      "bid": "Ember & Grain",
+      "predicted": 28.5,
+      "reference": 28.5
+    }
+  ],
+  "errors": []
+}
