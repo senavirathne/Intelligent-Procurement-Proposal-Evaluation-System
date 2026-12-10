@@ -1,0 +1,329 @@
+[
+  {
+    "id": "saffron",
+    "name": "Saffron Table",
+    "summary": "A dedicated dispatch kitchen proposes staffed service and itemised programme billing.",
+    "pages": [
+      {
+        "title": "Offer and institutional record",
+        "passages": [
+          {
+            "id": "p1a",
+            "text": "The enclosed copy of our Sri Lankan certificate of incorporation records Saffron Table under the fictional business registration ST-DEMO-17. The registered activity is institutional catering. A board extract authorises the operations director to sign this offer and the accompanying rate schedule for the Rajagiriya training centre. Both reproductions belong to the coursework case."
+          },
+          {
+            "id": "p1b",
+            "text": "Our two institutional clients each received catering throughout the three years from 1 January 2021 to 31 December 2023. The reference records give Lake Reed Academy, residential lunches averaging LKR 340,000 per month, and Kumbuk Skills Institute, training breakfasts averaging LKR 275,000 per month. Their fictional facilities desks can verify the service logs at lake@case.example and kumbuk@case.example respectively."
+          },
+          {
+            "id": "p1c",
+            "text": "The duty coordinator opens a service sheet for each booking. It records room, serving time, expected attendance and the person authorised to change the count. A second coordinator covers leave. Both work from the same booking register so that a change made after the morning briefing reaches the van crew and the steward leading the service."
+          }
+        ]
+      },
+      {
+        "title": "Kitchen and inspection file",
+        "passages": [
+          {
+            "id": "p2a",
+            "text": "Our signed self-declaration identifies our own kitchen in Rajagiriya. The attached photograph register shows the dedicated vegetable wash, separate raw preparation bench, covered hot-pass area and locked cleaning cupboard. Hygiene logs record cleaning between batches. The production supervisor signs each sheet against the photograph number and keeps the original at the premises for the purchaser's site inspection."
+          },
+          {
+            "id": "p2b",
+            "text": "The copy of the Public Health Inspector certificate for our Rajagiriya kitchen names the inspector for that kitchen's local area. It is valid from 1 January 2024 to 31 December 2024 and covers the bid closing date of 13 March 2024. The sample certificate record ST-PHI-04 identifies the same premises as the signed declaration."
+          },
+          {
+            "id": "p2c",
+            "text": "Each van compartment takes removable crates. The loading supervisor assigns a seal number to each crate and compares that number with the receiving slip during handover. Any broken seal is written into the service sheet against the affected course. The coordinator can trace a replacement batch to the cook and route that carried it."
+          }
+        ]
+      },
+      {
+        "title": "Menus and table service",
+        "passages": [
+          {
+            "id": "p3a",
+            "text": "Breakfast, lunch, dinner and refreshments are available as a buffet in chafing dishes. On request we provide packed meals and packed refreshments for any of these sittings. A sample lunch pairs red rice, dhal, greens and fish with a separately labelled vegetarian portion. A packing list matches portions to participant counts before the van leaves."
+          },
+          {
+            "id": "p3b",
+            "text": "We supply our own crockery, cutlery, paper plates, serviettes, chafing dishes and tablecloths. The steward checks the dispatch manifest against the agreed number of places and carries reserve covers. CBS supplies its furniture and refrigerator. After each sitting the steward counts equipment back into marked crates and records any loss separately from returned food."
+          },
+          {
+            "id": "p3c",
+            "text": "For a seminar with two tea breaks the coordinator labels morning and afternoon trays separately. Small savouries, fruit and tea travel in different crates to prevent moisture damage. Where a participant reports an allergy, the supervisor identifies the relevant ingredients from the recipe sheet and tells the organiser if kitchen handling cannot exclude cross-contact."
+          }
+        ]
+      },
+      {
+        "title": "Call-off and staff arrangements",
+        "passages": [
+          {
+            "id": "p4a",
+            "text": "We accept orders on one day's notice, including weekends, from the Director or an authorised CBS officer. A call placed 24 hours before service releases a reserved cook and van for breakfast, lunch, dinner or refreshments. The duty coordinator confirms attendance and serving time in writing and asks the organiser to acknowledge any later change."
+          },
+          {
+            "id": "p4b",
+            "text": "We obtain police clearances for every steward and driver. Our current practice is to present the records to CBSL Security at the venue entrance on the first service day. No copies are sent to the Director of Security Services in advance. The named supervisor holds the roster and can match each document to the person at the gate."
+          },
+          {
+            "id": "p4c",
+            "text": "Two stewards serve the first forty guests. The coordinator adds a steward for each additional group of twenty and records who will brief replacements. At close, the lead counts leftover portions, separates sealed items from plate waste and takes all waste away. The organiser signs the service sheet when the room has been cleared."
+          }
+        ]
+      },
+      {
+        "title": "Rates and bid instrument",
+        "passages": [
+          {
+            "id": "p5a",
+            "text": "All prices are in LKR, inclusive of all local taxes. A single flat rate per category applies to every menu in that category. Rates are fixed through 31 March 2025. Per head, normal buffet lunch or dinner costs 1,250, international buffet 1,850 and buffet breakfast 650. Breakfast, lunch and dinner packets cost 480, 850 and 900 respectively."
+          },
+          {
+            "id": "p5b",
+            "text": "The attached bid guarantee is for LKR 50,000 and is valid until 30 April 2024. It is payable to the Central Bank of Sri Lanka and issued by a licensed commercial bank operating in Sri Lanka. The original is available at tender opening. The instrument identifier ST-BG-04 and issuer record in this exercise are fictional."
+          },
+          {
+            "id": "p5c",
+            "text": "Refreshment options are priced per participant in the same currency. Tea or coffee is 110, a drink with one savoury or cake is 225, and a drink with two pieces is 320. For each booking the dispatch sheet states the selected option and quantity. The venue confirms the count before the cashier transfers it into the sales ledger."
+          }
+        ]
+      },
+      {
+        "title": "Financial records and settlement",
+        "passages": [
+          {
+            "id": "p6a",
+            "text": "The enclosed copies of audited financial statements cover the three years ended 31 March 2021, 31 March 2022 and 31 March 2023. Each includes the auditor's opinion, balance sheet and cash flow statement. The last accounts show illustrative cash of LKR 2.4 million against monthly ingredient purchases of LKR 730,000. Exhibit ST-FS preserves the year labels for review."
+          },
+          {
+            "id": "p6b",
+            "text": "We issue a separate invoice for each programme within seven calendar days of service. The invoice carries the booking reference, service dates, approved headcounts and the agreed menu category. If the same department runs two events on one day, each receives its own invoice. The accounts supervisor attaches the organiser's signed service sheet before dispatch."
+          },
+          {
+            "id": "p6c",
+            "text": "The duty manager reconciles confirmed orders with dispatch quantities every Friday. Where a returned tray contains unused food, the record distinguishes spare portions from a reduction agreed with the organiser. Only the authorised quantity reaches the billing ledger. A review note identifies the person who approved a correction and the service record that supports it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "palmyra",
+    "name": "Palmyra Kitchens",
+    "summary": "A training-event caterer combines a staffed buffet offer with a separate transport rider.",
+    "pages": [
+      {
+        "title": "Company and contracting history",
+        "passages": [
+          {
+            "id": "p1a",
+            "text": "Palmyra Kitchens supplies a copy of its business registration certificate issued in Sri Lanka. The fictional registration PK-DEMO-11 lists catering and event service as business activities. A director signs for the same legal entity on the offer cover, the rate card and the transport rider. The dispatch van uses a shortened trading name on its doors."
+          },
+          {
+            "id": "p1b",
+            "text": "Our institutional experience record covers one client, Wewa Learning House, from January 2021 through 31 December 2023. Its signed reference describes lunch for residential classes, averaging LKR 185,000 per month, and names the estates coordinator at wewa@case.example. Weekend household functions supplied other sales. We can document only this one institutional client for the three-year period."
+          },
+          {
+            "id": "p1c",
+            "text": "For block bookings the organiser receives a single planning contact, who records room access, meal counts and breaks on a shared worksheet. The cook receives a printout for each day. A substitute coordinator can read the change history if the original organiser is away, which helps avoid preparing two lunches for the same class."
+          }
+        ]
+      },
+      {
+        "title": "Production and local inspection",
+        "passages": [
+          {
+            "id": "p2a",
+            "text": "We prepare food in our own kitchen in Kotte. The signed self-declaration and dated photographs show a washable preparation area, drinking-water point and segregated cold storage. A hygiene checklist assigns the raw bench, wash station and hot-pass cleaning tasks to separate shifts. The kitchen supervisor keeps signed sheets available when the tender team visits."
+          },
+          {
+            "id": "p2b",
+            "text": "The area Public Health Inspector certificate for this kitchen expired on 29 February 2024. Our application for renewal has a receipt dated 4 March, but the replacement certificate was pending at bid closing on 13 March 2024. The attached copy shows the old expiry date. A receipt records an application and carries no extension of validity."
+          },
+          {
+            "id": "p2c",
+            "text": "Cooks label each batch with the class name before weighing portions. On routes with a large number of snack deliveries, a second checker compares the label with the loading sequence. If a crate reaches the wrong loading bay the dispatcher strikes through the old van number and initials the amended entry."
+          }
+        ]
+      },
+      {
+        "title": "Meals, service stock and bookings",
+        "passages": [
+          {
+            "id": "p3a",
+            "text": "We serve breakfast, lunch, dinner and refreshments as a buffet in chafing dishes. Packed meals and packed refreshments are available on request for any sitting. A sample lunch has yellow rice, pumpkin curry, greens and fish. Staff label the vegetarian alternative before sealing it so the same order can be served in the hall or sent with departing trainees."
+          },
+          {
+            "id": "p3b",
+            "text": "Our stores supply our own cutlery, serving spoons and tablecloths for each sitting. We rely on CBS to provide crockery and chafing dishes at the venue. If a room has no matching plates or heated trays, the organiser must arrange them before the crew arrives. Our base quotation covers laundering and collection of our stock."
+          },
+          {
+            "id": "p3c",
+            "text": "Breakfast and tea orders can be accepted on one day's notice. Buffet lunches and dinners require at least two days' notice because the meat supplier closes its next-day order book before our training contact finishes taking counts. When dates are known earlier we hold space on the route, but provisional space does not confirm those meals."
+          }
+        ]
+      },
+      {
+        "title": "Personnel and service handover",
+        "passages": [
+          {
+            "id": "p4a",
+            "text": "We obtain police clearance for every member of the service crew. Before deployment we submit each clearance and the roster in advance to the Director of Security Services at CBSL. A substitute waits for the same submission before joining the crew. The dispatcher records the acknowledgement alongside the date on which the person first worked at the venue."
+          },
+          {
+            "id": "p4b",
+            "text": "The shift leader sets aside a quiet table for the organiser to check the menu before participants arrive. Stewards keep spare glasses and serving spoons separate from used items and bring visible spills to the attention of the duty supervisor. After the last guest, they document breakages and remove sealed bins through the loading exit."
+          },
+          {
+            "id": "p4c",
+            "text": "A driver telephones the coordinator when the van reaches the delivery bay. If access is delayed, staff write down the waiting time, check the condition of the food and contact the organiser before unloading. A signed handover identifies the room and named coordinator responsible for accepting that particular delivery."
+          }
+        ]
+      },
+      {
+        "title": "Rate card and bank undertaking",
+        "passages": [
+          {
+            "id": "p5a",
+            "text": "This signed rate card quotes LKR prices inclusive of all local taxes. One flat rate per category applies to every menu within it and rates are fixed through 31 March 2025. Per guest the standard buffet costs 1,090, international buffet 1,620 and buffet breakfast 590. Breakfast, lunch and dinner packs cost 440, 730 and 780 respectively."
+          },
+          {
+            "id": "p5b",
+            "text": "Our bid guarantee for LKR 50,000 is payable to the Central Bank of Sri Lanka. The fictional issuing licensed commercial bank operating in Sri Lanka gives an expiry of 15 April 2024 in instrument PK-G-09. The original accompanies this offer. The bank has yet to approve the longer requested validity and the enclosed instrument carries the shorter date."
+          },
+          {
+            "id": "p5c",
+            "text": "A basic tea service costs 95 per person, increasing to 195 with one snack and 280 with two. For repeat courses the organiser can rotate snacks within each purchased category. The crew writes the selected option onto the attendance slip so both the kitchen and the accounts desk can tie quantities to the session."
+          }
+        ]
+      },
+      {
+        "title": "Rider and accounting exhibits",
+        "passages": [
+          {
+            "id": "p6a",
+            "text": "The signed transport rider reserves a fuel surcharge of 8 percent on all quoted menu rates if the supplier's diesel cost rises by more than 10 percent. This price escalation applies during the contract period, including before 31 March 2025. It takes effect on written notice even for categories described as fixed in the rate card."
+          },
+          {
+            "id": "p6b",
+            "text": "We attach audited financial statements for the years ended 31 March 2021 and 31 March 2022. The third year ended 31 March 2023 is represented by unaudited management accounts only. The finance manager can explain movements in stock and receivables from that ledger. The auditor has not issued an opinion for the latest year."
+          },
+          {
+            "id": "p6c",
+            "text": "Our cashier submits a programme-specific invoice within seven calendar days after service. The accounts clerk lists each approved menu, portion count and event date. A class that lasts several days has a single programme reference and is billed after its last sitting. Two simultaneous programmes receive separate invoices and separate signed attendance slips."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ember",
+    "name": "Ember & Grain",
+    "summary": "A small delivery team proposes boxed meals, rotating menus and a monthly billing cycle.",
+    "pages": [
+      {
+        "title": "Trading profile and order desk",
+        "passages": [
+          {
+            "id": "p1a",
+            "text": "The attached certificate of incorporation is a copy of the Sri Lankan business registration for Ember & Grain, fictional number EG-DEMO-32. The registered trading activity includes prepared meals supplied for delivery. The two owner-managers divide purchasing and dispatch responsibilities. Either can confirm a booking, while changes to price require both to initial the revised quotation."
+          },
+          {
+            "id": "p1b",
+            "text": "The order desk records the room, guest count and packaging preferences on a numbered card. It gives the organiser a copy once both sides agree the menu. For changes, a mark against the original quantity identifies what the kitchen should prepare. The driver uses the latest signed card to count boxes at the loading door."
+          },
+          {
+            "id": "p1c",
+            "text": "Our standard route keeps a reserve shelf for special diets. The packer uses a coloured paper band to identify each named order and keeps the slips in a separate envelope. The van carries a copy of the list so the receiving organiser can distribute special orders without opening every box in the stack."
+          }
+        ]
+      },
+      {
+        "title": "Shared preparation facilities",
+        "passages": [
+          {
+            "id": "p2a",
+            "text": "We rent a shared kitchen for evening preparation and do not own a kitchen. The operator allocates separate shelves for our ingredients and gives the shift lead a cleaning log. We record bench sanitation before and after our slot. Our offer includes the rental booking and cleaning sheet. Photographs of the premises can be requested from its operator."
+          },
+          {
+            "id": "p2b",
+            "text": "Supplier crates are counted at arrival against a market list prepared that morning. The lead cook notes any substitution before starting a batch. A shortage of green beans can be covered by another listed vegetable after the menu coordinator contacts the organiser. Fish or an identified allergen always needs the organiser's explicit agreement before substitution."
+          },
+          {
+            "id": "p2c",
+            "text": "Every outgoing tray has a batch slip with the cook's initials, preparation time and destination. The driver returns the signed slip after delivery. If a participant telephones about an item, the owner can locate the corresponding batch and establish what went into the dish without recording the names of other participants."
+          }
+        ]
+      },
+      {
+        "title": "Boxed menus and refreshments",
+        "passages": [
+          {
+            "id": "p3a",
+            "text": "We provide packed meals for breakfast, lunch and dinner, with packed refreshments available on request. Buffet service is outside our offer. For a standard lunch the boxes contain rice, two vegetables and a fish or lentil choice. Each shipment includes a packing list that separates ordinary portions from the organiser's special orders."
+          },
+          {
+            "id": "p3b",
+            "text": "Breakfast options rotate between string hoppers with dhal and a vegetable roti box. Lunch options rotate between red rice with greens and noodles with a seasonal vegetable mix. For afternoon delivery, fruit and a small savoury travel in separate wrappers. The order desk confirms the day's menu before printing the labels."
+          },
+          {
+            "id": "p3c",
+            "text": "If a function moves to an upstairs room the driver will deliver to the entrance agreed on the order card. The receiving organiser counts the boxes before signing. A short delivery can be corrected from the remaining route stock where the same sealed menu is available. The driver documents what was exchanged before leaving."
+          }
+        ]
+      },
+      {
+        "title": "Booking window and delivery route",
+        "passages": [
+          {
+            "id": "p4a",
+            "text": "We require at least two days' notice for every booking. A request received with only one day's notice cannot be accepted, even for breakfast packets. We buy ingredients in a single market run and cannot reserve an extra preparation slot on the day before a new event. The order desk records the time it confirmed each request."
+          },
+          {
+            "id": "p4b",
+            "text": "The owner drives the first vehicle and a second driver covers the eastern leg when the route divides. The route sheet lists count, delivery bay and the local organiser's contact extension. If a road is closed, the owner tells the organiser the revised arrival time and records what was agreed for any missed break."
+          },
+          {
+            "id": "p4c",
+            "text": "A receiving coordinator can report a torn box on the delivery slip before signing. We inspect any reserve portion from that batch before offering it as a replacement. A refund request records the menu, quantity and batch number. The owners resolve disputed counts from the acceptance slip and return a copy of their decision."
+          }
+        ]
+      },
+      {
+        "title": "Menu quotation",
+        "passages": [
+          {
+            "id": "p5a",
+            "text": "Our illustrative LKR prices are inclusive of local taxes. A rice lunch with dhal is 610 per person and the fish option costs 720, so menus in the same lunch category carry different rates. Breakfast boxes cost 375 and a tea break with one savoury costs 155. The price list is valid for sixty days from this offer."
+          },
+          {
+            "id": "p5b",
+            "text": "For a rehearsal order of forty participants, twenty fish lunches and twenty dhal lunches total LKR 26,600. The organiser may switch the split before purchase of the ingredients if the new amount is confirmed in writing. An additional five tea breaks add LKR 775. The route card shows the final headcount and delivery location."
+          },
+          {
+            "id": "p5c",
+            "text": "A new quotation is needed after the price list expires. The owner will offer current ingredient prices at that point and the organiser may choose another menu or cancel an unconfirmed booking. An accepted order keeps the price on its own order card until delivery. The quotation number travels with the corresponding dispatch record."
+          }
+        ]
+      },
+      {
+        "title": "Reconciliation and enquiries",
+        "passages": [
+          {
+            "id": "p6a",
+            "text": "The accounts desk issues one consolidated monthly invoice covering all programmes delivered in that calendar month. It does not produce a separate invoice per programme within seven days of service. Each line does carry an event reference and a signed delivery quantity. The purchaser receives the combined statement in the first week of the following month."
+          },
+          {
+            "id": "p6b",
+            "text": "The dispatch owner keeps a copy of the returned delivery card in route order. If the accounts clerk discovers a difference between the ordered count and the received count, she asks the receiving coordinator to initial the amendment. An amendment states the reason and the quantity and stays with the original record for later reconciliation."
+          },
+          {
+            "id": "p6c",
+            "text": "A comment sheet accompanies the last delivery of a multi-day course. The organiser can circle the menu and record whether the portions and arrival time suited the timetable. The owners review this information before offering that menu again and keep participant feedback separate from contact and payment records."
+          }
+        ]
+      }
+    ]
+  }
+]

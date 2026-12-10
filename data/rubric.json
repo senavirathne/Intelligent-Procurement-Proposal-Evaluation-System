@@ -1,0 +1,462 @@
+{
+  "version": "1.0",
+  "title": "Centre for Banking Studies catering",
+  "reference": "09/04/017/2024/001",
+  "source": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/about/tender_sec_20240225_providing_of_catering_services_to_centre_for_banking_studies_central_bank_of_sri_lanka_e.pdf",
+  "closing": "2024-03-13",
+  "period": "1 April 2024 – 31 March 2025",
+  "requirements": [
+    {
+      "id": "E1",
+      "title": "Business registration",
+      "weight": 6,
+      "page": 2,
+      "clause": "Invitation 1.1 and 9(iii)",
+      "category": "Eligibility",
+      "description": "Establish Sri Lankan business registration and identify the supporting copy.",
+      "aliases": [
+        "business registration",
+        "certificate of incorporation",
+        "registered company",
+        "registrar of companies",
+        "company extract",
+        "incorporated",
+        "company registration"
+      ],
+      "checks": [
+        {
+          "label": "Sri Lankan registration",
+          "pattern": "(?=.*(?:sri lanka|colombo|registrar of companies))(?=.*(?:regist|incorporat))"
+        },
+        {
+          "label": "Documentary copy",
+          "pattern": "(?:certified|registry|registration|company) (?:copy|extract)|cop(?:y|ies).{0,70}(?:certificate|registration|incorporation)|(?:certificate|extract).{0,75}(?:copy|attached|reproduced|enclosed|exhibit)|copy of this record"
+        }
+      ],
+      "adverse": [
+        "(?:registration|extract).{0,35}(?:pending|to follow)"
+      ],
+      "risk": "The legal identity of the contracting entity may need verification.",
+      "request": "supply the registration extract and identify its issuing authority"
+    },
+    {
+      "id": "E2",
+      "title": "Institutional experience",
+      "weight": 9,
+      "page": 5,
+      "clause": "Invitation 1.1 and 9(ii), Annex I",
+      "category": "Eligibility",
+      "description": "Document two institutional clients over the three-year period ending 31 December 2023.",
+      "aliases": [
+        "institutional client",
+        "client institution",
+        "client reference",
+        "reference letter",
+        "institutional catering",
+        "service history",
+        "contract history",
+        "client record"
+      ],
+      "checks": [
+        {
+          "label": "Two institutional clients",
+          "pattern": "(?:2|both) (?:institution|client|reference|contract)|second (?:client|institution|reference)|(?:clients?|institutions?) (?:1|2)\\b"
+        },
+        {
+          "label": "Three-year period",
+          "pattern": "2021.{0,230}2023|3 (?:consecutive |calendar )?years?.{0,90}2023"
+        },
+        {
+          "label": "Client records",
+          "pattern": "reference|invoice|contract (?:register|extract|record)|client (?:ledger|record)|client.*signed"
+        }
+      ],
+      "adverse": [
+        "only (?:1|a single) (?:institution|client)|second (?:institution|reference|client).{0,60}(?:pending|unavailable|shorter)"
+      ],
+      "risk": "Experience may fall outside the requested institutional service window.",
+      "request": "provide dated service records for both institutional clients"
+    },
+    {
+      "id": "E3",
+      "title": "Kitchen and hygiene evidence",
+      "weight": 10,
+      "page": 2,
+      "clause": "Invitation 1.2 and 9(iv)",
+      "category": "Eligibility",
+      "description": "Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",
+      "aliases": [
+        "own kitchen",
+        "owned kitchen",
+        "kitchen ownership",
+        "production kitchen",
+        "commissary",
+        "kitchen photographs",
+        "self declaration",
+        "kitchen ownership",
+        "preparation kitchen"
+      ],
+      "checks": [
+        {
+          "label": "Owned kitchen",
+          "pattern": "(?:own(?:s|ed)?|company.owned|belongs to).{0,45}(?:kitchen|commissary|premises)|(?:kitchen|commissary|premises).{0,45}(?:owned|own outright|ownership|belongs to)"
+        },
+        {
+          "label": "Hygiene controls",
+          "pattern": "hygien|sanita|hand.?wash|cleaning|separat.{0,60}(?:raw|cooked)|temperature log"
+        },
+        {
+          "label": "Signed declaration",
+          "pattern": "(?:signed|self|ownership) declaration|declaration.{0,28}(?:signed|ownership)"
+        },
+        {
+          "label": "Kitchen photographs",
+          "pattern": "photo(?:graph)?(?:s|graphic)?\\b|photographic"
+        }
+      ],
+      "adverse": [
+        "(?:rent|hire|shared|leas).{0,32}(?:kitchen|commissary|premises)|(?:photographs?|declaration).{0,30}(?:to follow|unavailable|pending)"
+      ],
+      "risk": "Kitchen control or documentary support may need verification.",
+      "request": "identify who owns the premises and provide the signed declaration and kitchen photographs"
+    },
+    {
+      "id": "E4",
+      "title": "Public Health Inspector licence",
+      "weight": 10,
+      "page": 3,
+      "clause": "Invitation 9(ix)",
+      "category": "Eligibility",
+      "description": "Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",
+      "aliases": [
+        "public health inspector",
+        "phi certificate",
+        "phi licence",
+        "public health inspection",
+        "food premises certificate",
+        "public health licence"
+      ],
+      "checks": [
+        {
+          "label": "PHI authority",
+          "pattern": "public health inspector|\\bphi\\b"
+        },
+        {
+          "label": "Kitchen-area coverage",
+          "pattern": "kitchen|premises|jurisdiction|district|public health area"
+        },
+        {
+          "label": "Valid at closing",
+          "dateTarget": "2024-03-13",
+          "dateRole": "licence"
+        }
+      ],
+      "adverse": [
+        "(?:licen[cs]e|certificate|renewal).{0,40}(?:pending|awaited|expired)|awaiting.{0,25}renewal"
+      ],
+      "risk": "The inspection record may not cover the premises at bid closing.",
+      "request": "provide the local inspector’s certificate, premises address and validity dates"
+    },
+    {
+      "id": "S1",
+      "title": "Buffet and packed service",
+      "weight": 9,
+      "page": 7,
+      "clause": "Annex II 1.1(iv)",
+      "category": "Service delivery",
+      "description": "Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.",
+      "aliases": [
+        "buffet",
+        "chafing dishes",
+        "packed meal",
+        "meal packs",
+        "meal packets",
+        "packed refreshment",
+        "refreshment packs",
+        "boxed meals"
+      ],
+      "checks": [
+        {
+          "label": "Buffet service",
+          "pattern": "buffet"
+        },
+        {
+          "label": "Hot holding equipment",
+          "pattern": "chaf+ing|chaf[f]?er|heated (?:serving )?(?:dish|pan)|hot.holding"
+        },
+        {
+          "label": "Packed meals",
+          "pattern": "(?:pack(?:ed|et|aged)?|boxed|sealed).{0,35}(?:meal|breakfast|lunch|dinner)|(?:meal|breakfast|lunch|dinner).{0,12}(?:pack|box)"
+        },
+        {
+          "label": "Packed refreshments",
+          "pattern": "(?:pack(?:ed|et|aged)?|boxed|sealed).{0,70}(?:refreshment|snack)|(?:refreshment|snack).{0,22}(?:pack|box)"
+        }
+      ],
+      "adverse": [
+        "buffet only|(?:packed|boxed) (?:meals?|refreshments?).{0,26}(?:unavailable|excluded)|no (?:packed|boxed) (?:meals?|refreshments?)"
+      ],
+      "risk": "A programme may require meal formats outside the offer.",
+      "request": "confirm the available packed meals and refreshments and describe hot buffet service"
+    },
+    {
+      "id": "S2",
+      "title": "Supplier-owned serviceware",
+      "weight": 5,
+      "page": 7,
+      "clause": "Annex II 1.1(ii)(b)",
+      "category": "Service delivery",
+      "description": "Provide the bidder’s own tableware, serving equipment and table supplies.",
+      "aliases": [
+        "own crockery",
+        "crockery",
+        "cutlery",
+        "serviceware",
+        "table linen",
+        "tablecloth",
+        "serviettes",
+        "serving stock"
+      ],
+      "checks": [
+        {
+          "label": "Supplier provides equipment",
+          "pattern": "(?:we|our (?:team|company|inventory)|supplier|bidder).{0,45}(?:own|bring|suppl|provide)|our (?:own|crockery|cutlery|serviceware|serving)|(?:company.owned|our stock|our inventory)"
+        },
+        {
+          "label": "Crockery and cutlery",
+          "pattern": "(?:plates?|crockery).{0,90}(?:cutlery|forks?|spoons?)|(?:cutlery|forks?|spoons?).{0,90}(?:plates?|crockery)"
+        },
+        {
+          "label": "Hot dishes and table supplies",
+          "pattern": "(?=.*(?:chaf+ing|heated pan|serving dish))(?=.*(?:linen|cloth|napkin|serviette))"
+        }
+      ],
+      "adverse": [
+        "(?:venue|centre|client|host).{0,40}(?:provide|suppl|lend).{0,40}(?:cutlery|plate|linen|chaf)|(?:linen|plates).{0,20}(?:hired|rented)"
+      ],
+      "risk": "The client may have to source unpriced equipment.",
+      "request": "identify which serviceware, hot dishes and table supplies are in your inventory"
+    },
+    {
+      "id": "S3",
+      "title": "One-day ordering",
+      "weight": 7,
+      "page": 7,
+      "clause": "Annex II 1.1(vii–viii)",
+      "category": "Service delivery",
+      "description": "Accept an authorised event order with one day of notice.",
+      "aliases": [
+        "notice",
+        "next day",
+        "lead time",
+        "event order",
+        "dispatch window",
+        "minimum order time",
+        "previous day"
+      ],
+      "checks": [
+        {
+          "label": "Order commitment",
+          "pattern": "(?:accept|confirm|dispatch|deliver|fulfil|book|order|service|call.off).{0,80}(?:notice|order|next day|hours?|days?)|(?:notice|next day).{0,65}(?:accept|order|dispatch|service)"
+        },
+        {
+          "label": "One day or faster",
+          "pattern": "\\b(?:1|a) (?:calendar )?day.{0,25}(?:notice|ahead|before|lead)|\\b24[ -]hours?|next[ -]day|(?:day before|previous day|preceding day)|\\b(?:12|18)[ -]hours?"
+        }
+      ],
+      "adverse": [
+        "(?:48|72)[ -]hours?|(?:2|3) (?:working |calendar )?days?.{0,25}(?:notice|ahead|lead|before)|minimum.{0,12}(?:2|3) days"
+      ],
+      "risk": "A short-notice event may miss its catering slot.",
+      "request": "confirm the shortest order-to-service interval you can commit to"
+    },
+    {
+      "id": "S4",
+      "title": "Staff security clearance",
+      "weight": 8,
+      "page": 8,
+      "clause": "Annex II 1.2(vii–viii)",
+      "category": "Service delivery",
+      "description": "Obtain police clearances for deployed staff and send them to CBSL Security in advance.",
+      "aliases": [
+        "police clearance",
+        "police checks",
+        "security clearance",
+        "police certificate",
+        "staff vetting",
+        "security services"
+      ],
+      "checks": [
+        {
+          "label": "Police records",
+          "pattern": "police.{0,40}(?:clearance|check|record|report|certificat|vetting)|clearance.{0,25}police"
+        },
+        {
+          "label": "Advance submission",
+          "pattern": "(?:before|in advance|ahead of|prior to|preceding day).{0,60}(?:deploy|arrival|service|event|shift|duty|entry|access|roster)|(?:deliver|submit|send|forward|lodge).{0,60}(?:before|in advance|prior to|ahead of)"
+        },
+        {
+          "label": "CBSL Security recipient",
+          "pattern": "(?:cbsl|central bank|director).{0,30}security|security services|security director"
+        }
+      ],
+      "adverse": [
+        "on arrival|at (?:the )?(?:gate|first shift)|after (?:deployment|arrival|the event)|on (?:the )?first day|(?:clearance|certificates?).{0,40}(?:pending|on request)"
+      ],
+      "risk": "Late clearance documents may delay entry to the site.",
+      "request": "identify the security recipient and the submission deadline before deployment"
+    },
+    {
+      "id": "C1",
+      "title": "Firm, tax-inclusive rates",
+      "weight": 12,
+      "page": 9,
+      "clause": "Invitation 3, Annex II 1.1(v–vi), Annex III",
+      "category": "Commercial",
+      "description": "Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",
+      "aliases": [
+        "price schedule",
+        "rates",
+        "tax inclusive",
+        "local taxes",
+        "menu category",
+        "fuel surcharge",
+        "price revision",
+        "price adjustment",
+        "tariff"
+      ],
+      "checks": [
+        {
+          "label": "Sri Lankan rupees",
+          "pattern": "\\blkr\\b|\\brupees?\\b|sri lankan rupee"
+        },
+        {
+          "label": "Local taxes included",
+          "pattern": "tax.inclusive|taxes included|includ(?:e[sd]?|ing).{0,35}(?:tax|vat)|inclusive of.{0,35}tax|gross of.{0,25}tax"
+        },
+        {
+          "label": "Flat category rates",
+          "pattern": "(?:flat|single|uniform|1|same) (?:per.head |unit |gross )?(?:rate|price|tariff).{0,100}(?:category|band|menu)|(?:flat|single|1) (?:category|menu.category) rate|(?:category|menu).{0,50}(?:flat|single) rate"
+        },
+        {
+          "label": "Fixed until contract end",
+          "pattern": "(?:fixed|firm|unchanged|held|remain|locked).{0,100}(?:31 march 2025|contract (?:end|period)|full (?:contract|term))|31 march 2025.{0,60}(?:fixed|firm|unchanged)"
+        }
+      ],
+      "adverse": [
+        "(?:fuel|diesel|inflation|supplier cost).{0,65}(?:surcharge|revis|increase|adjust|escalat)|(?:surcharge|escalat|adjustment).{0,55}(?:fuel|diesel|inflation)|(?:rates?|prices?).{0,40}(?:subject to|reviewed quarterly|may (?:increase|change|be revised))"
+      ],
+      "risk": "A price qualification may change the amount paid across the contract.",
+      "request": "reconcile all price qualifications and confirm the tax-inclusive tariff for the full term"
+    },
+    {
+      "id": "C2",
+      "title": "Bid security",
+      "weight": 8,
+      "page": 1,
+      "clause": "Invitation 4 and Annex IV",
+      "category": "Commercial",
+      "description": "Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",
+      "aliases": [
+        "bid guarantee",
+        "bid security",
+        "bid bond",
+        "bank draft",
+        "tender guarantee",
+        "earnest money"
+      ],
+      "checks": [
+        {
+          "label": "LKR 50,000 security",
+          "pattern": "(?:lkr|rs|rupees?)\\.?\\s*50 ?000\\b|50 ?000 (?:sri lankan )?rupees"
+        },
+        {
+          "label": "Eligible bank instrument",
+          "pattern": "(?=.*(?:bank draft|bank guarantee|bid guarantee|bid bond))(?=.*licensed commercial bank)(?=.*(?:sri lanka|colombo))"
+        },
+        {
+          "label": "Payable to CBSL",
+          "pattern": "(?:payable to|beneficiary.{0,12}|in favou?r of|to the order of).{0,25}(?:cbsl|central bank of sri lanka)"
+        },
+        {
+          "label": "Valid through 30 April 2024",
+          "dateTarget": "2024-04-30",
+          "dateRole": "security"
+        }
+      ],
+      "adverse": [
+        "(?:bid security|bid guarantee|bank draft).{0,50}(?:pending|to follow|after opening)"
+      ],
+      "risk": "An insufficient or short-dated instrument may affect admissibility.",
+      "request": "provide the instrument showing amount, issuer, beneficiary, expiry and availability at opening"
+    },
+    {
+      "id": "C3",
+      "title": "Audited financial statements",
+      "weight": 9,
+      "page": 3,
+      "clause": "Invitation 8 and 9(viii)",
+      "category": "Commercial",
+      "description": "Supply audited financial statements for three years ending December 2022 or March 2023.",
+      "aliases": [
+        "audited accounts",
+        "audited financial statements",
+        "financial statements",
+        "auditor",
+        "audit opinion",
+        "audited statements"
+      ],
+      "checks": [
+        {
+          "label": "Audited accounts",
+          "pattern": "\\baudited (?:annual |financial )?(?:accounts|statements|report)|audit (?:opinions?|reports?)|auditor.s (?:report|opinion)"
+        },
+        {
+          "label": "Three annual sets",
+          "pattern": "3 (?:annual |consecutive |financial |audited |year.end )*(?:sets|years|accounts|periods|statements|reports)|2020.{0,60}2021.{0,60}2022|2021.{0,60}2022.{0,60}2023"
+        },
+        {
+          "label": "Permitted year end",
+          "pattern": "(?:31 )?december 2022|(?:31 )?march 2023"
+        }
+      ],
+      "adverse": [
+        "unaudited|management accounts only|audit.{0,20}(?:pending|in progress)|only (?:1|2) (?:years|audited)"
+      ],
+      "risk": "Financial capacity may be difficult to assess over the specified period.",
+      "request": "identify all three year ends and supply their auditor opinions"
+    },
+    {
+      "id": "C4",
+      "title": "Programme invoices",
+      "weight": 7,
+      "page": 2,
+      "clause": "Invitation 7, Payment Method (i)",
+      "category": "Commercial",
+      "description": "Issue a separate invoice for each programme within seven days of service.",
+      "aliases": [
+        "programme invoice",
+        "invoices",
+        "billing",
+        "invoice",
+        "per programme",
+        "billing cycle"
+      ],
+      "checks": [
+        {
+          "label": "Programme-specific invoice",
+          "pattern": "(?:each|per|every|individual|separate|single|by) (?:training )?(?:programme|program|event)|(?:programme|program|event).{0,20}(?:wise|specific|by.programme)|(?:invoice|bill).{0,15}(?:per|by) (?:programme|event)"
+        },
+        {
+          "label": "Within one week",
+          "pattern": "(?:within|no later than|by|in) (?:1 week|a week|[1-7] (?:calendar )?days?)|same day|next (?:business |working )?day|within (?:the )?(?:following|next) week"
+        }
+      ],
+      "adverse": [
+        "fortnightly|monthly billing|month.end|(?:10|14|15|30) (?:calendar |working )?days?.{0,35}(?:after service|after delivery|to (?:issue|invoice))"
+      ],
+      "risk": "Late or combined invoices may delay reconciliation of each programme.",
+      "request": "show the programme-level invoice and its latest issue date"
+    }
+  ]
+}

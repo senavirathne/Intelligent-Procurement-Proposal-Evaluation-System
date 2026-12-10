@@ -1,0 +1,319 @@
+[
+  {
+    "bid": "saffron",
+    "req": "E1",
+    "grade": "full",
+    "relevant": [
+      "p1a"
+    ],
+    "rationale": "A copy of the incorporation certificate identifies the Sri Lankan bidder and registered activity."
+  },
+  {
+    "bid": "saffron",
+    "req": "E2",
+    "grade": "full",
+    "relevant": [
+      "p1b"
+    ],
+    "rationale": "Two identified institutions each have the full three-year period, service, approximate monthly value and a contact route."
+  },
+  {
+    "bid": "saffron",
+    "req": "E3",
+    "grade": "full",
+    "relevant": [
+      "p2a"
+    ],
+    "rationale": "A signed ownership declaration and photograph register identify the kitchen and show how the team separates and cleans its preparation areas."
+  },
+  {
+    "bid": "saffron",
+    "req": "E4",
+    "grade": "full",
+    "relevant": [
+      "p2b"
+    ],
+    "rationale": "The area Public Health Inspector certificate identifies the kitchen. Its January to December 2024 validity includes the March closing date."
+  },
+  {
+    "bid": "saffron",
+    "req": "S1",
+    "grade": "full",
+    "relevant": [
+      "p3a"
+    ],
+    "rationale": "The bidder offers all sittings as a heated buffet and all four as packs on request."
+  },
+  {
+    "bid": "saffron",
+    "req": "S2",
+    "grade": "full",
+    "relevant": [
+      "p3b"
+    ],
+    "rationale": "The dispatch inventory lists bidder-owned dining ware, serving equipment and linen."
+  },
+  {
+    "bid": "saffron",
+    "req": "S3",
+    "grade": "full",
+    "relevant": [
+      "p4a"
+    ],
+    "rationale": "The coordinator explicitly accepts all listed services on one day of notice from authorised CBS staff."
+  },
+  {
+    "bid": "saffron",
+    "req": "S4",
+    "grade": "partial",
+    "relevant": [
+      "p4b"
+    ],
+    "rationale": "Police clearances exist for all deployed staff, but first-day presentation at the gate misses the advance submission to CBSL Security."
+  },
+  {
+    "bid": "saffron",
+    "req": "C1",
+    "grade": "full",
+    "relevant": [
+      "p5a",
+      "p5c"
+    ],
+    "rationale": "The main schedule states LKR, all taxes, a flat rate within each category and the full price-hold date. The refreshment schedule provides the associated per-person figures."
+  },
+  {
+    "bid": "saffron",
+    "req": "C2",
+    "grade": "full",
+    "relevant": [
+      "p5b"
+    ],
+    "rationale": "The bid guarantee specifies the correct amount, end date, beneficiary, licensed local commercial bank and availability at tender opening."
+  },
+  {
+    "bid": "saffron",
+    "req": "C3",
+    "grade": "full",
+    "relevant": [
+      "p6a"
+    ],
+    "rationale": "Three successive audited year ends are listed, with the most recent on 31 March 2023."
+  },
+  {
+    "bid": "saffron",
+    "req": "C4",
+    "grade": "full",
+    "relevant": [
+      "p6b"
+    ],
+    "rationale": "A separate invoice is due for every programme within seven calendar days of service."
+  },
+  {
+    "bid": "palmyra",
+    "req": "E1",
+    "grade": "full",
+    "relevant": [
+      "p1a"
+    ],
+    "rationale": "A copy of a Sri Lankan business registration certificate identifies the legal bidder."
+  },
+  {
+    "bid": "palmyra",
+    "req": "E2",
+    "grade": "partial",
+    "relevant": [
+      "p1b"
+    ],
+    "rationale": "One institution supplies a reference across the required period. Household functions do not establish a second institutional client."
+  },
+  {
+    "bid": "palmyra",
+    "req": "E3",
+    "grade": "full",
+    "relevant": [
+      "p2a"
+    ],
+    "rationale": "A signed declaration and dated photographs document the bidder-owned kitchen, storage arrangement and hygiene records."
+  },
+  {
+    "bid": "palmyra",
+    "req": "E4",
+    "grade": "partial",
+    "relevant": [
+      "p2b"
+    ],
+    "rationale": "The area inspector and certificate are identified, but the document expired before closing and the renewal receipt grants no extension."
+  },
+  {
+    "bid": "palmyra",
+    "req": "S1",
+    "grade": "full",
+    "relevant": [
+      "p3a"
+    ],
+    "rationale": "The service offer covers buffet and on-request packed meals and refreshments. The separate equipment assessment captures who provides the dishes."
+  },
+  {
+    "bid": "palmyra",
+    "req": "S2",
+    "grade": "partial",
+    "relevant": [
+      "p3b"
+    ],
+    "rationale": "The bidder owns cutlery and linen. It requires CBS to provide crockery and heated serving dishes."
+  },
+  {
+    "bid": "palmyra",
+    "req": "S3",
+    "grade": "partial",
+    "relevant": [
+      "p3c"
+    ],
+    "rationale": "Breakfast and tea are available with one day of notice. Lunch and dinner require at least two days."
+  },
+  {
+    "bid": "palmyra",
+    "req": "S4",
+    "grade": "full",
+    "relevant": [
+      "p4a"
+    ],
+    "rationale": "Staff police clearances go to the Director of Security Services at CBSL before deployment, including for substitute crew."
+  },
+  {
+    "bid": "palmyra",
+    "req": "C1",
+    "grade": "partial",
+    "relevant": [
+      "p5a",
+      "p5c",
+      "p6a"
+    ],
+    "rationale": "The rate card promises flat, tax-inclusive LKR categories through the end date. The signed transport rider allows an 8 percent mid-contract increase."
+  },
+  {
+    "bid": "palmyra",
+    "req": "C2",
+    "grade": "partial",
+    "relevant": [
+      "p5b"
+    ],
+    "rationale": "The beneficiary, bank and amount fit the request. The actual guarantee ends on 15 April 2024 instead of 30 April."
+  },
+  {
+    "bid": "palmyra",
+    "req": "C3",
+    "grade": "partial",
+    "relevant": [
+      "p6b"
+    ],
+    "rationale": "The submission includes two audited years and only management accounts for the last year."
+  },
+  {
+    "bid": "palmyra",
+    "req": "C4",
+    "grade": "full",
+    "relevant": [
+      "p6c"
+    ],
+    "rationale": "Invoices are programme-specific, with a seven-calendar-day deadline after service."
+  },
+  {
+    "bid": "ember",
+    "req": "E1",
+    "grade": "full",
+    "relevant": [
+      "p1a"
+    ],
+    "rationale": "A copy identifies the Sri Lankan business registration and the bidder that will perform the contract."
+  },
+  {
+    "bid": "ember",
+    "req": "E2",
+    "grade": "absent",
+    "relevant": [],
+    "rationale": "No institutional client reference, service period or comparable client record is supplied."
+  },
+  {
+    "bid": "ember",
+    "req": "E3",
+    "grade": "partial",
+    "relevant": [
+      "p2a"
+    ],
+    "rationale": "Cleaning records support hygiene at the rented premises. The bidder explicitly disclaims ownership and only offers to request photographs."
+  },
+  {
+    "bid": "ember",
+    "req": "E4",
+    "grade": "absent",
+    "relevant": [],
+    "rationale": "There is no local Public Health Inspector certificate or validity information."
+  },
+  {
+    "bid": "ember",
+    "req": "S1",
+    "grade": "partial",
+    "relevant": [
+      "p3a"
+    ],
+    "rationale": "The offer covers packed main meals and refreshments but expressly excludes buffet service."
+  },
+  {
+    "bid": "ember",
+    "req": "S2",
+    "grade": "absent",
+    "relevant": [],
+    "rationale": "No inventory or commitment establishes that the bidder will supply service tableware, linen or buffet equipment."
+  },
+  {
+    "bid": "ember",
+    "req": "S3",
+    "grade": "partial",
+    "relevant": [
+      "p4a"
+    ],
+    "rationale": "The booking plan addresses lead time but states that one day is insufficient for every booking. This is an explicit exception."
+  },
+  {
+    "bid": "ember",
+    "req": "S4",
+    "grade": "absent",
+    "relevant": [],
+    "rationale": "The staffing passages contain no police record or commitment to provide advance personnel clearance."
+  },
+  {
+    "bid": "ember",
+    "req": "C1",
+    "grade": "partial",
+    "relevant": [
+      "p5a",
+      "p5b",
+      "p5c"
+    ],
+    "rationale": "Prices include tax and use LKR. The worked order reflects different lunch prices, and the limited validity needs a new quotation during the contract."
+  },
+  {
+    "bid": "ember",
+    "req": "C2",
+    "grade": "absent",
+    "relevant": [],
+    "rationale": "There is no bid guarantee, draft or related undertaking in the submission."
+  },
+  {
+    "bid": "ember",
+    "req": "C3",
+    "grade": "absent",
+    "relevant": [],
+    "rationale": "Monthly billing and records do not include audited financial statements for any year."
+  },
+  {
+    "bid": "ember",
+    "req": "C4",
+    "grade": "partial",
+    "relevant": [
+      "p6a"
+    ],
+    "rationale": "Event references appear on individual lines, but one consolidated monthly invoice misses both programme-level invoicing and the seven-day deadline."
+  }
+]
