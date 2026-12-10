@@ -1,0 +1,14 @@
+import {cp,mkdir,copyFile,stat} from "node:fs/promises";
+import {resolve,dirname} from "node:path";
+import {fileURLToPath} from "node:url";
+import {createRequire} from "node:module";
+const root=fileURLToPath(new URL("../",import.meta.url));
+const dest=resolve(process.argv[2]||resolve(root,"dist"));
+const require=createRequire(import.meta.url);
+const pdfjs=process.env.PDFJS_DIR||dirname(require.resolve("pdfjs-dist/package.json"));
+await mkdir(resolve(dest,"vendor"),{recursive:true});
+for(const p of ["index.html","app","data","coursework/documents"])await cp(resolve(root,p),resolve(dest,p),{recursive:true});
+for(const name of ["pdf.min.mjs","pdf.worker.min.mjs"])await copyFile(resolve(pdfjs,"build",name),resolve(dest,"vendor",name));
+await copyFile(resolve(pdfjs,"LICENSE"),resolve(dest,"vendor/PDFJS-LICENSE"));
+for(const p of ["app/ui.mjs","coursework/documents/tender-brief.pdf","data/bids.json"])await stat(resolve(dest,p));
+console.log("Built dashboard and case files in "+dest);
