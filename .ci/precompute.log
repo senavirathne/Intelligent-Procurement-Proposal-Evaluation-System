@@ -1,0 +1,40 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6871.83it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/precompute.py", line 24, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/precompute.py", line 15, in main
+    results = run_benchmark(load_case(), Ontology.load(), live=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/evaluate.py", line 45, in run_benchmark
+    runs = {s: retrieval_benchmark(case, retriever, variants if s == "reworded" else None) for s in SETTINGS}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/benchmark.py", line 23, in retrieval_benchmark
+    ranking = [h.passage.id for h in retriever.rank(index, requirement, wording)]
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/retrieval.py", line 101, in rank
+    signals["dense"] = [similarity[p.id] for p in index.bid.passages]
+                        ~~~~~~~~~~^^^^^^
+KeyError: 'p4b'
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/evaluate.py", line 166, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/evaluate.py", line 150, in main
+    results = run_benchmark(load_case(), Ontology.load())
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/evaluate.py", line 45, in run_benchmark
+    runs = {s: retrieval_benchmark(case, retriever, variants if s == "reworded" else None) for s in SETTINGS}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/benchmark.py", line 23, in retrieval_benchmark
+    ranking = [h.passage.id for h in retriever.rank(index, requirement, wording)]
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Intelligent-Procurement-Proposal-Evaluation-System/Intelligent-Procurement-Proposal-Evaluation-System/ippes/retrieval.py", line 101, in rank
+    signals["dense"] = [similarity[p.id] for p in index.bid.passages]
+                        ~~~~~~~~~~^^^^^^
+KeyError: 'p4b'
