@@ -37,6 +37,7 @@ def test_all_conditions_met_with_exact_quotes_is_full():
     assert finding.assessor == "llm"
     assert finding.ungrounded == 0
     assert [e.passage.id for e in finding.evidence] == ["p5b"]
+    assert "valid until 30 April 2024" in finding.evidence[0].quotes
     assert finding.summary == "Qualifying bid guarantee."
 
 

@@ -17,6 +17,7 @@ class Evidence:
     retrieval_score: float
     matched: tuple[str, ...]
     alerts: tuple[str, ...]
+    quotes: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)

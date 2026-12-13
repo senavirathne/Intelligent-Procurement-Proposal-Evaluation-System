@@ -73,7 +73,7 @@ class LlmAssessor:
     def _finding(self, bid_id: str, requirement: Requirement, hits: list[Hit], reply: dict) -> Finding:
         hits_by_id = {h.passage.id: h for h in hits}
         answers = {str(c.get("label", "")).strip().lower(): c for c in reply.get("checks", []) if isinstance(c, dict)}
-        matched, alerts, ungrounded = {}, {}, 0
+        matched, alerts, quotes, ungrounded = {}, {}, {}, 0
         for condition in requirement.checks:
             answer = answers.get(condition.label.lower(), {})
             status = answer.get("status")
@@ -85,17 +85,20 @@ class LlmAssessor:
             bucket = matched if status == "met" else alerts
             note = condition.label if status == "met" else f"Contradicts: {condition.label}"
             bucket.setdefault(answer["passage_id"], []).append(note)
+            quotes.setdefault(answer["passage_id"], []).append(str(answer["quote"]))
         for limitation in reply.get("limitations", []):
             if not isinstance(limitation, dict):
                 continue
             if grounded(hits_by_id, limitation.get("passage_id"), limitation.get("quote")):
                 reason = str(limitation.get("reason") or "Limits the offer")
                 alerts.setdefault(limitation["passage_id"], []).append(reason)
+                quotes.setdefault(limitation["passage_id"], []).append(str(limitation["quote"]))
             else:
                 ungrounded += 1
         covered = {label for labels in matched.values() for label in labels}
         evidence = tuple(
-            Evidence(h.passage, h.score, tuple(matched.get(h.passage.id, [])), tuple(alerts.get(h.passage.id, [])))
+            Evidence(h.passage, h.score, tuple(matched.get(h.passage.id, [])), tuple(alerts.get(h.passage.id, [])),
+                     tuple(dict.fromkeys(quotes.get(h.passage.id, []))))
             for h in hits if h.passage.id in matched or h.passage.id in alerts)
         missing = tuple(c.label for c in requirement.checks if c.label not in covered)
         return Finding(
