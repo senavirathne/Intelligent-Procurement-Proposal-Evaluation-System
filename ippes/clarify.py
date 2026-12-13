@@ -105,14 +105,25 @@ class ClarificationWriter:
         cited = tuple(e.passage.id for e in finding.evidence)
         refs = ", ".join(f"p.{e.passage.page} §{e.passage.id}" for e in finding.evidence)
         location = f"Please refer to {refs}." if refs else "No supporting passage was identified in your proposal."
-        missing = ", ".join(finding.missing) or "a qualification in the offer"
         return Clarification(
-            bid_id=finding.bid_id, requirement_id=r.id,
-            gap=f"{r.title}: not established ({missing}).",
+            bid_id=finding.bid_id, requirement_id=r.id, gap=template_gap(finding),
             risk_level=template_risk(finding), risk_reason=r.risk,
             questions=(Question(f"Could you {r.request}? {location} Tender p.{r.page}, {r.clause}.", cited),),
             points_at_stake=r.weight - finding.points, source="template",
         )
+
+
+def template_gap(finding: Finding) -> str:
+    title = finding.requirement.title
+    if finding.grade == "absent":
+        return f"No passage addresses {title.lower()} ({', '.join(finding.missing)})."
+    parts = []
+    if finding.missing:
+        parts.append(f"{', '.join(finding.missing)} not established")
+    if finding.alerts:
+        reasons = "; ".join(dict.fromkeys(f"{reason.lower()} (p.{p.page} {p.id})" for p, reason in finding.alerts))
+        parts.append(f"the offer is qualified: {reasons}")
+    return f"{title}: " + ", and ".join(parts) + "."
 
 
 def template_risk(finding: Finding) -> str:

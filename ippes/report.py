@@ -58,7 +58,7 @@ def verify_citations(text: str, case: Case) -> tuple[str, int]:
 
 def template_report(results: list[BidResult], clarifications: list[Clarification]) -> str:
     lines = ["## Ranking", ""]
-    lines += [f"{r.rank}. {r.bid.name}: {r.score} / 100 ({r.counts['full']} fully met, {r.counts['partial']} "
+    lines += [f"{r.rank}. {r.bid.name}: {r.score:g} / 100 ({r.counts['full']} fully met, {r.counts['partial']} "
               f"partially met, {r.counts['absent']} not addressed)" for r in results]
     for r in results:
         weak = [f for f in r.findings if f.grade != "full"]
@@ -67,9 +67,10 @@ def template_report(results: list[BidResult], clarifications: list[Clarification
                   f"({', '.join(f'[{r.bid.id}:{e.passage.id}]' for e in f.evidence) or 'no supporting passage'})"
                   for f in weak] or ["- Every requirement is fully met."]
     asks = [c for c in clarifications if c.risk_level == "high"]
+    names = {r.bid.id: r.bid.name for r in results}
     if asks:
         lines += ["", "## High-risk clarifications", ""]
-        lines += [f"- {c.bid_id} {c.requirement_id}: {c.questions[0].text}" for c in asks]
+        lines += [f"- {names.get(c.bid_id, c.bid_id)}, {c.requirement_id}: {c.questions[0].text}" for c in asks]
     lines += ["", f"_{CAVEAT}_", ""]
     return "\n".join(lines)
 

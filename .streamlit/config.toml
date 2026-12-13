@@ -1,0 +1,41 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 8
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#4b3c8f"
+backgroundColor = "#f6f7f9"
+secondaryBackgroundColor = "#eceff3"
+textColor = "#1d2a36"
+borderColor = "#dde2e8"
+showWidgetBorder = true
+baseRadius = "6px"
+baseFontSize = 15
+font = "Public Sans, sans-serif"
+headingFontSizes = ["1.75rem", "1.3rem", "1.1rem"]
+headingFontWeights = [700, 600, 600]
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-600-normal.woff2"
+weight = 600
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-700-normal.woff2"
+weight = 700
+style = "normal"

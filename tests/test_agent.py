@@ -96,3 +96,11 @@ def test_rule_cross_check_flags_qualified_commitments_and_pending_documents():
     kinds = {(f.kind, f.requirement_id) for f in findings}
     assert ("contradiction", "C1") in kinds
     assert any(f.kind == "pending_document" and "p2b" in f.passage_ids for f in findings)
+
+
+def test_offering_a_service_on_request_is_not_a_pending_document():
+    saffron = next(r for r in RESULTS if r.bid.id == "saffron")
+
+    findings = rule_cross_check(CASE.bid("saffron"), saffron)
+
+    assert not any(f.kind == "pending_document" and "p3a" in f.passage_ids for f in findings)

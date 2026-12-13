@@ -18,7 +18,10 @@ from ippes.retrieval import Retriever
 
 FINDING_KINDS = ("contradiction", "unsupported_claim", "pending_document", "outlier", "inconsistency")
 SEVERITIES = ("high", "medium", "low")
-PENDING = re.compile(r"\b(pending|to follow|on request|can be requested|yet to|awaiting|not yet)\b", re.IGNORECASE)
+PENDING = re.compile(
+    r"\b(pending|to follow|can be requested|yet to|awaiting|not yet)\b"
+    r"|\b(?:photographs?|certificates?|documents?|cop(?:y|ies)|records?|statements?)\b[^.]{0,40}\bon request\b",
+    re.IGNORECASE)
 
 SYSTEM = """You are an audit agent supporting a public procurement evaluation committee. Cross-check the claims in one bidder's proposal against the RFP requirements, the automatic assessment and the other proposals.
 Look for:

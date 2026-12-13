@@ -33,7 +33,7 @@ def test_template_report_lists_the_ranking_and_caveats_without_an_llm():
     report = committee_report(CASE, RESULTS, [], [], ScriptedChat(lambda m, t: None))
 
     assert report.source == "template"
-    assert "1. Saffron Table: 96.0 / 100" in report.markdown
+    assert "1. Saffron Table: 96 / 100" in report.markdown
     assert "decision remains with the evaluation committee" in report.markdown
 
 
