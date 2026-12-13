@@ -200,47 +200,29 @@ def markdown(results: dict) -> str:
               "|---|---|---|---|---|"]
     for name, a in results["assessment"].items():
         lines.append(f"| {name} | {a['accuracy']:.4f} | {a['macro_f1']:.4f} | {a['score_mae']} | {a['kendall_tau']} |")
-    llm = results["assessment"].get("llm")
-    if llm:
-        lines += ["", f"LLM judge: {llm['fallbacks']} fallbacks to rules, {llm['ungrounded_citations']} ungrounded "
-                      f"citations rejected, Cohen's kappa with rules {llm['kappa_with_rules']}."]
-        if llm["errors"]:
-            lines += ["", "| Bid | Requirement | LLM grade | Reference |", "|---|---|---|---|"]
-            lines += [f"| {e['bid']} | {e['requirement']} | {e['predicted']} | {e['reference']} |" for e in llm["errors"]]
-    c = results["clarifications"]
-    lines += ["", "## Clarifications", "",
-              f"{c['count']} drafted ({', '.join(f'{k}: {v}' for k, v in c['by_source'].items())}); risk "
-              f"{', '.join(f'{k}: {v}' for k, v in c['by_risk'].items())}. {c['questions_citing_the_bid']} of "
-              f"{c['questions']} questions cite the bid's own passages; {c['questions_naming_another_bidder']} name another bidder."]
-    x = results["cross_check"]
-    lines += ["", "## Cross-check against known issues", "", "| Source | Findings | Issues found | Recall | Findings matching an issue |",
-              "|---|---|---|---|---|"]
-    lines += [f"| {s} | {x[s]['findings']} | {x[s]['issues_found']} / {x[s]['issues']} | {x[s]['recall']} | "
-              f"{x[s]['findings_matching_an_issue']} |" for s in ("agent", "rules")]
-    lines += ["", "Agent runs: " + ", ".join(f"{bid} {r['status']} ({r['steps']} steps)" for bid, r in x["runs"].items())]
-    llm = results["assessment"].get("llm")
-    if llm:
-        lines += ["", f"LLM judge: {llm['fallbacks']} fallbacks to rules, {llm['ungrounded_citations']} ungrounded "
-                      f"citations rejected, Cohen's kappa with rules {llm['kappa_with_rules']}."]
-        if llm["errors"]:
-            lines += ["", "| Bid | Requirement | LLM grade | Reference |", "|---|---|---|---|"]
-            lines += [f"| {e['bid']} | {e['requirement']} | {e['predicted']} | {e['reference']} |" for e in llm["errors"]]
-    c = results["clarifications"]
-    lines += ["", "## Clarifications", "",
-              f"{c['count']} drafted ({', '.join(f'{k}: {v}' for k, v in c['by_source'].items())}); risk "
-              f"{', '.join(f'{k}: {v}' for k, v in c['by_risk'].items())}. {c['questions_citing_the_bid']} of "
-              f"{c['questions']} questions cite the bid's own passages; {c['questions_naming_another_bidder']} name another bidder."]
-    x = results["cross_check"]
-    lines += ["", "## Cross-check against known issues", "", "| Source | Findings | Issues found | Recall | Findings matching an issue |",
-              "|---|---|---|---|---|"]
-    lines += [f"| {s} | {x[s]['findings']} | {x[s]['issues_found']} / {x[s]['issues']} | {x[s]['recall']} | "
-              f"{x[s]['findings_matching_an_issue']} |" for s in ("agent", "rules")]
-    lines += ["", "Agent runs: " + ", ".join(f"{bid} {r['status']} ({r['steps']} steps)" for bid, r in x["runs"].items())]
     lines += ["", "| Bid | Reference | " + " | ".join(results["assessment"]) + " |",
               "|---|---|" + "---|" * len(results["assessment"])]
     first = next(iter(results["assessment"].values()))
     for bid, reference in first["reference_scores"].items():
         lines.append(f"| {bid} | {reference} | " + " | ".join(str(a["scores"][bid]) for a in results["assessment"].values()) + " |")
+    llm = results["assessment"].get("llm")
+    if llm:
+        lines += ["", f"LLM judge: {llm['fallbacks']} fallbacks to rules, {llm['ungrounded_citations']} ungrounded "
+                      f"citations rejected, Cohen's kappa with rules {llm['kappa_with_rules']}."]
+        if llm["errors"]:
+            lines += ["", "| Bid | Requirement | LLM grade | Reference |", "|---|---|---|---|"]
+            lines += [f"| {e['bid']} | {e['requirement']} | {e['predicted']} | {e['reference']} |" for e in llm["errors"]]
+    c = results["clarifications"]
+    lines += ["", "## Clarifications", "",
+              f"{c['count']} drafted ({', '.join(f'{k}: {v}' for k, v in c['by_source'].items())}); risk "
+              f"{', '.join(f'{k}: {v}' for k, v in c['by_risk'].items())}. {c['questions_citing_the_bid']} of "
+              f"{c['questions']} questions cite the bid's own passages; {c['questions_naming_another_bidder']} name another bidder."]
+    x = results["cross_check"]
+    lines += ["", "## Cross-check against known issues", "", "| Source | Findings | Issues found | Recall | Findings matching an issue |",
+              "|---|---|---|---|---|"]
+    lines += [f"| {s} | {x[s]['findings']} | {x[s]['issues_found']} / {x[s]['issues']} | {x[s]['recall']} | "
+              f"{x[s]['findings_matching_an_issue']} |" for s in ("agent", "rules")]
+    lines += ["", "Agent runs: " + ", ".join(f"{bid} {r['status']} ({r['steps']} steps)" for bid, r in x["runs"].items())]
     return "\n".join(lines) + "\n"
 
 
