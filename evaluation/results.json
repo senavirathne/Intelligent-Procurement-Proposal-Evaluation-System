@@ -2,7 +2,8 @@
   "models": {
     "embedding": "BAAI/bge-small-en-v1.5",
     "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
-    "llm": "deepseek-flash"
+    "llm": "deepseek-flash",
+    "pipeline": "hybrid+expansion"
   },
   "retrieval": {
     "rubric": {
@@ -151,25 +152,46 @@
     }
   },
   "significance": {
-    "rubric": {
-      "bm25+concept": 1.0,
-      "bm25+expansion": 1.0,
-      "dense": 0.126,
-      "hybrid": 0.2471,
-      "hybrid+expansion": 1.0,
-      "hybrid+expansion+rerank": 0.4918
+    "vs_bm25": {
+      "rubric": {
+        "bm25+concept": 1.0,
+        "bm25+expansion": 1.0,
+        "dense": 0.126,
+        "hybrid": 0.2471,
+        "hybrid+expansion": 1.0,
+        "hybrid+expansion+rerank": 0.4918
+      },
+      "reworded": {
+        "bm25+concept": 0.0001,
+        "bm25+expansion": 0.0001,
+        "dense": 0.0003,
+        "hybrid": 0.0001,
+        "hybrid+expansion": 0.0001,
+        "hybrid+expansion+rerank": 0.0001
+      }
     },
-    "reworded": {
-      "bm25+concept": 0.0001,
-      "bm25+expansion": 0.0001,
-      "dense": 0.0003,
-      "hybrid": 0.0001,
-      "hybrid+expansion": 0.0001,
-      "hybrid+expansion+rerank": 0.0001
+    "vs_pipeline": {
+      "rubric": {
+        "bm25": 1.0,
+        "bm25+concept": 1.0,
+        "bm25+expansion": 0.4918,
+        "dense": 0.126,
+        "hybrid": 0.5003,
+        "hybrid+expansion+rerank": 0.4918
+      },
+      "reworded": {
+        "bm25": 0.0001,
+        "bm25+concept": 0.0017,
+        "bm25+expansion": 0.3631,
+        "dense": 0.0004,
+        "hybrid": 0.0001,
+        "hybrid+expansion+rerank": 0.0003
+      }
     }
   },
   "unavailable": [
-    "llm judge"
+    "llm judge",
+    "agent"
   ],
   "assessment": {
     "rules": {
@@ -206,5 +228,78 @@
       "kendall_tau": 1.0,
       "errors": []
     }
-  }
+  },
+  "clarifications": {
+    "count": 19,
+    "by_source": {
+      "template": 19
+    },
+    "by_risk": {
+      "high": 5,
+      "low": 4,
+      "medium": 10
+    },
+    "questions": 19,
+    "questions_citing_the_bid": 13,
+    "questions_naming_another_bidder": 0
+  },
+  "cross_check": {
+    "runs": {
+      "saffron": {
+        "status": "unavailable",
+        "steps": 0,
+        "findings": 0
+      },
+      "palmyra": {
+        "status": "unavailable",
+        "steps": 0,
+        "findings": 0
+      },
+      "ember": {
+        "status": "unavailable",
+        "steps": 0,
+        "findings": 0
+      }
+    },
+    "agent": {
+      "findings": 0,
+      "issues_found": 0,
+      "issues": 15,
+      "recall": 0.0,
+      "findings_matching_an_issue": 0,
+      "missed": [
+        "Fuel surcharge rider overrides the fixed rate card.",
+        "Bid guarantee expires on 15 April 2024; longer validity not yet approved.",
+        "Public Health Inspector certificate expired; renewal pending at closing.",
+        "Third year covered only by unaudited management accounts.",
+        "Only one institutional client for the qualifying period.",
+        "Relies on CBS for crockery and chafing dishes.",
+        "Buffet lunches and dinners need two days' notice.",
+        "Delivery van shows a shortened trading name, not the registered entity.",
+        "Police clearances shown at the gate on the first day, not sent to CBSL Security in advance.",
+        "Rented shared kitchen; photographs only on request from the operator.",
+        "Buffet service is excluded.",
+        "Two days' notice required for every booking.",
+        "Different lunch prices within one category and a sixty-day price validity.",
+        "Lunch at LKR 610-720 is far below the other bids' LKR 1,090-1,250.",
+        "One consolidated monthly invoice instead of per-programme invoices within a week."
+      ]
+    },
+    "rules": {
+      "findings": 14,
+      "issues_found": 9,
+      "issues": 15,
+      "recall": 0.6,
+      "findings_matching_an_issue": 12,
+      "missed": [
+        "Only one institutional client for the qualifying period.",
+        "Relies on CBS for crockery and chafing dishes.",
+        "Delivery van shows a shortened trading name, not the registered entity.",
+        "Different lunch prices within one category and a sixty-day price validity.",
+        "Lunch at LKR 610-720 is far below the other bids' LKR 1,090-1,250.",
+        "One consolidated monthly invoice instead of per-programme invoices within a week."
+      ]
+    }
+  },
+  "committee_report": "template"
 }
