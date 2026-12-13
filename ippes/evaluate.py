@@ -17,10 +17,12 @@ from pathlib import Path
 from ippes.assessment import RuleAssessor, evaluate
 from ippes.benchmark import retrieval_benchmark
 from ippes.case import ROOT, Case, load_case
-from ippes.metrics import classification_report, kendall_tau, mean, paired_randomization_test
+from ippes.judge import LlmAssessor
+from ippes.llm import LLM_MODEL, default_chat
+from ippes.metrics import classification_report, cohen_kappa, kendall_tau, mean, paired_randomization_test
 from ippes.models import CACHE_DIR, EMBEDDING_MODEL, RERANK_MODEL, ModelUnavailable, default_embedder, default_reranker
 from ippes.ontology import Ontology
-from ippes.retrieval import METHODS, Retriever
+from ippes.retrieval import METHODS, PIPELINE, Retriever
 from ippes.scoring import weighted_score
 from ippes.vectorstore import VectorStore
 
@@ -34,7 +36,8 @@ def load_variants(path: Path = EVALUATION / "query_variants.json") -> dict[str, 
 
 def run_benchmark(case: Case, ontology: Ontology, cache_dir: Path = CACHE_DIR, live: bool = False) -> dict:
     embedder, reranker = default_embedder(cache_dir, live), default_reranker(cache_dir, live)
-    store = VectorStore(embedder, collection="benchmark")
+    chat = default_chat(cache_dir, live)
+    store = VectorStore(embedder, namespace="benchmark")
     variants = load_variants()
     retrieval = {setting: {} for setting in SETTINGS}
     per_query, unavailable = [], []
@@ -49,18 +52,47 @@ def run_benchmark(case: Case, ontology: Ontology, cache_dir: Path = CACHE_DIR, l
             for setting, run in runs.items():
                 retrieval[setting][name] = _rounded(run["mean"])
                 per_query += [{"setting": setting, "method": name, **_row(q)} for q in run["queries"]]
+        rules_assessor = RuleAssessor(Retriever(ontology, "bm25+concept"))
+        rules = evaluate(case.bids, case.rubric, rules_assessor)
+        assessment = {"rules": assessment_report(case, rules)}
+        judged = _judge(case, LlmAssessor(Retriever(ontology, PIPELINE, store=store, reranker=reranker), chat,
+                                          fallback=rules_assessor))
+        if judged:
+            assessment["llm"] = {**assessment_report(case, judged), **_judge_notes(rules, judged)}
+        else:
+            unavailable.append("llm judge")
     finally:
         store.drop()
-        embedder.cache.save()
-        reranker.cache.save()
-    rules = evaluate(case.bids, case.rubric, RuleAssessor(Retriever(ontology, "bm25+concept")))
+        for cache in (embedder.cache, reranker.cache, chat.cache):
+            cache.save()
     return {
-        "models": {"embedding": EMBEDDING_MODEL, "reranker": RERANK_MODEL},
+        "models": {"embedding": EMBEDDING_MODEL, "reranker": RERANK_MODEL, "llm": LLM_MODEL},
         "retrieval": retrieval,
         "significance": _significance(per_query),
         "unavailable": unavailable,
-        "assessment": {"rules": assessment_report(case, rules)},
+        "assessment": assessment,
         "per_query": per_query,
+    }
+
+
+def _judge(case: Case, assessor: LlmAssessor):
+    """The LLM judge's results, or None when its replies (or the pipeline's model outputs) are missing."""
+    try:
+        results = evaluate(case.bids, case.rubric, assessor)
+    except ModelUnavailable:
+        return None
+    judged = [f for r in results for f in r.findings if f.assessor == "llm"]
+    return results if judged else None
+
+
+def _judge_notes(rules, judged) -> dict:
+    rule_grades = {(f.bid_id, f.requirement.id): f.grade for r in rules for f in r.findings}
+    findings = [f for r in judged for f in r.findings]
+    return {
+        "fallbacks": sum(f.assessor != "llm" for f in findings),
+        "ungrounded_citations": sum(f.ungrounded for f in findings),
+        "kappa_with_rules": round(cohen_kappa([rule_grades[(f.bid_id, f.requirement.id)] for f in findings],
+                                              [f.grade for f in findings]), 4),
     }
 
 
@@ -108,8 +140,9 @@ def _rounded(values: dict) -> dict:
 
 
 def markdown(results: dict) -> str:
+    models = results["models"]
     lines = ["# Benchmark results", "",
-             f"Embedding model `{results['models']['embedding']}`, re-ranker `{results['models']['reranker']}`.", ""]
+             f"Embedding `{models['embedding']}`, re-ranker `{models['reranker']}`, LLM `{models['llm']}`.", ""]
     for setting, title in (("rubric", "Rubric wording (30 queries)"), ("reworded", "Reworded queries (60 queries)")):
         methods = results["retrieval"][setting]
         if not methods:
@@ -127,6 +160,10 @@ def markdown(results: dict) -> str:
               "|---|---|---|---|---|"]
     for name, a in results["assessment"].items():
         lines.append(f"| {name} | {a['accuracy']:.4f} | {a['macro_f1']:.4f} | {a['score_mae']} | {a['kendall_tau']} |")
+    llm = results["assessment"].get("llm")
+    if llm:
+        lines += ["", f"LLM judge: {llm['fallbacks']} fallbacks to rules, {llm['ungrounded_citations']} ungrounded "
+                      f"citations rejected, Cohen's kappa with rules {llm['kappa_with_rules']}."]
     lines += ["", "| Bid | Reference | " + " | ".join(results["assessment"]) + " |",
               "|---|---|" + "---|" * len(results["assessment"])]
     first = next(iter(results["assessment"].values()))

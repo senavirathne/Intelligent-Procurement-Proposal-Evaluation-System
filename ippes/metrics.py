@@ -67,6 +67,15 @@ def classification_report(reference: Sequence[str], predicted: Sequence[str], la
     }
 
 
+def cohen_kappa(a: Sequence[str], b: Sequence[str]) -> float:
+    """Agreement between two labelings beyond what their label frequencies give by chance."""
+    n = len(a)
+    observed = sum(x == y for x, y in zip(a, b, strict=True)) / n
+    labels = set(a) | set(b)
+    expected = sum((list(a).count(label) / n) * (list(b).count(label) / n) for label in labels)
+    return (observed - expected) / (1 - expected) if expected < 1 else 1.0
+
+
 def kendall_tau(a: Sequence[float], b: Sequence[float]) -> float:
     """Kendall's tau-b between two score lists for the same items."""
     concordant = discordant = ties_a = ties_b = 0

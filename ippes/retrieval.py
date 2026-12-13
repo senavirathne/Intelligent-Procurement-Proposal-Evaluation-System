@@ -16,7 +16,7 @@ from ippes.vectorstore import VectorStore
 class Hit:
     passage: Passage
     score: float
-    signals: dict[str, float] = field(default_factory=dict)
+    signals: dict[str, float | None] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -26,6 +26,9 @@ class Method:
     concept: bool = False
     rerank: bool = False
 
+
+# The configured pipeline: BM25 with ontology expansion and dense search, fused, then re-ranked.
+PIPELINE = "hybrid+expansion+rerank"
 
 # Each step of the ablation adds one component. "bm25+concept" is the previous JavaScript hybrid.
 METHODS = {
@@ -68,7 +71,7 @@ class BidIndex:
 
 class Retriever:
     def __init__(self, ontology: Ontology, method: str = "bm25", store: VectorStore | None = None,
-                 reranker: Reranker | None = None, rerank_depth: int = 10):
+                 reranker: Reranker | None = None, rerank_depth: int = 10, dense_depth: int = 10):
         if method not in METHODS:
             raise ValueError(f"Unknown retrieval method {method!r}; choose one of {list(METHODS)}")
         self.name, self.method = method, METHODS[method]
@@ -76,7 +79,8 @@ class Retriever:
             raise ValueError(f"{method} needs a vector store")
         if self.method.rerank and reranker is None:
             raise ValueError(f"{method} needs a reranker")
-        self.ontology, self.store, self.reranker, self.rerank_depth = ontology, store, reranker, rerank_depth
+        self.ontology, self.store, self.reranker = ontology, store, reranker
+        self.rerank_depth, self.dense_depth = rerank_depth, dense_depth
         self.concepts = ontology.concept_matcher()
 
     def index(self, bid: Bid) -> BidIndex:
@@ -97,16 +101,16 @@ class Retriever:
         if self.method.lexical:
             signals["bm25"] = index.lexical(self.lexical_query(requirement, query))
         if self.method.dense:
-            similarity = self.store.similarities(index.bid.id, query)
-            signals["dense"] = [similarity[p.id] for p in index.bid.passages]
+            nearest = self.store.search(index.bid.id, query, self.dense_depth)
+            signals["dense"] = [nearest.get(p.id) for p in index.bid.passages]
         if self.method.concept:
             signals["concept"] = index.concept(requirement.id)
         hits = _sorted_hits(index.bid.passages, self._fuse(signals), signals)
         return self._rerank(query, hits) if self.method.rerank else hits
 
-    def _fuse(self, signals: dict[str, list[float]]) -> list[float]:
+    def _fuse(self, signals: dict[str, list[float | None]]) -> list[float]:
         if len(signals) == 1:
-            return next(iter(signals.values()))
+            return [-1.0 if v is None else v for v in next(iter(signals.values()))]
         if self.method.concept:
             return [0.55 * b + 0.45 * c for b, c in zip(signals["bm25"], signals["concept"])]
         return reciprocal_rank_fusion(list(signals.values()))
@@ -119,11 +123,12 @@ class Retriever:
         return [rescored[i] for i in order] + rest
 
 
-def reciprocal_rank_fusion(signal_lists: list[list[float]], k: int = 60) -> list[float]:
-    """Sum of 1 / (k + rank) across signals; ties take the earlier position."""
+def reciprocal_rank_fusion(signal_lists: list[list[float | None]], k: int = 60) -> list[float]:
+    """Sum of 1 / (k + rank) across signals. Ties take the earlier position; None means not retrieved."""
     fused = [0.0] * len(signal_lists[0])
     for values in signal_lists:
-        order = sorted(range(len(values)), key=lambda i: (-values[i], i))
+        retrieved = [i for i, v in enumerate(values) if v is not None]
+        order = sorted(retrieved, key=lambda i: (-values[i], i))
         for rank, i in enumerate(order, start=1):
             fused[i] += 1 / (k + rank)
     return fused

@@ -1,4 +1,4 @@
-"""Passage embeddings in a Chroma collection. Every search is filtered to one bid."""
+"""Passage embeddings in Chroma, one collection per bid, so a search cannot cross bids."""
 from __future__ import annotations
 
 import chromadb
@@ -7,6 +7,7 @@ from chromadb.config import Settings
 from ippes.case import Bid
 from ippes.models import Embedder
 
+HNSW = {"hnsw": {"space": "cosine", "ef_construction": 200, "ef_search": 200}}
 _CLIENT = None
 
 
@@ -18,36 +19,44 @@ def _client():
 
 
 class VectorStore:
-    def __init__(self, embedder: Embedder, collection: str = "passages"):
-        self.embedder = embedder
-        self.collection = _client().get_or_create_collection(
-            collection, metadata={"hnsw:space": "cosine"}, embedding_function=None)
+    def __init__(self, embedder: Embedder, namespace: str = "passages"):
+        self.embedder, self.namespace = embedder, namespace
+        self.bid_ids: set[str] = set()
 
     def add(self, bid: Bid) -> None:
         vectors = self.embedder.embed([p.text for p in bid.passages], "passage")
-        self.collection.upsert(
-            ids=[f"{bid.id}/{p.id}" for p in bid.passages],
+        self._collection(bid.id).upsert(
+            ids=[p.id for p in bid.passages],
             embeddings=vectors.tolist(),
-            metadatas=[{"bid_id": bid.id, "passage_id": p.id, "page": p.page} for p in bid.passages],
+            metadatas=[{"bid_id": bid.id, "page": p.page} for p in bid.passages],
             documents=[p.text for p in bid.passages],
         )
+        self.bid_ids.add(bid.id)
 
-    def similarities(self, bid_id: str, query: str) -> dict[str, float]:
-        """Cosine similarity of the query to every passage of one bid."""
-        size = len(self.collection.get(where={"bid_id": bid_id}, include=[])["ids"])
-        if not size:
+    def search(self, bid_id: str, query: str, k: int = 10) -> dict[str, float]:
+        """Cosine similarity of the k passages of one bid nearest to the query."""
+        if bid_id not in self.bid_ids:
             return {}
+        collection = self._collection(bid_id)
         vector = self.embedder.embed([query], "query")[0]
-        result = self.collection.query(
-            query_embeddings=[vector.tolist()], n_results=size, where={"bid_id": bid_id},
-            include=["distances", "metadatas"])
-        return {m["passage_id"]: 1 - d for m, d in zip(result["metadatas"][0], result["distances"][0])}
+        result = collection.query(query_embeddings=[vector.tolist()], n_results=min(k, collection.count()),
+                                  include=["distances"])
+        return {passage_id: 1 - d for passage_id, d in zip(result["ids"][0], result["distances"][0])}
 
     def remove(self, bid_id: str) -> None:
-        self.collection.delete(where={"bid_id": bid_id})
+        if bid_id in self.bid_ids:
+            _client().delete_collection(self._name(bid_id))
+            self.bid_ids.discard(bid_id)
 
     def count(self) -> int:
-        return self.collection.count()
+        return sum(self._collection(b).count() for b in self.bid_ids)
 
     def drop(self) -> None:
-        _client().delete_collection(self.collection.name)
+        for bid_id in list(self.bid_ids):
+            self.remove(bid_id)
+
+    def _collection(self, bid_id: str):
+        return _client().get_or_create_collection(self._name(bid_id), configuration=HNSW, embedding_function=None)
+
+    def _name(self, bid_id: str) -> str:
+        return f"{self.namespace}-{bid_id}"

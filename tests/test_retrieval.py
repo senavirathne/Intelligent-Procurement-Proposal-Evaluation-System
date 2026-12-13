@@ -69,8 +69,14 @@ def test_reciprocal_rank_fusion_prefers_items_both_signals_rank_highly():
     assert fused[0] > fused[2] > fused[1]
 
 
+def test_passages_missing_from_a_signal_get_no_fusion_credit_from_it():
+    fused = reciprocal_rank_fusion([[0.9, 0.5, 0.1], [None, 0.7, None]], k=60)
+
+    assert fused == pytest.approx([1 / 61, 1 / 62 + 1 / 61, 1 / 63])
+
+
 def test_dense_and_hybrid_methods_use_the_vector_store():
-    store = VectorStore(fake_embedder(), collection="test-retrieval")
+    store = VectorStore(fake_embedder(), namespace="test-retrieval")
     try:
         retriever = Retriever(ONTOLOGY, "hybrid", store=store)
         index = retriever.index(CASE.bid("saffron"))
@@ -84,7 +90,7 @@ def test_dense_and_hybrid_methods_use_the_vector_store():
 
 
 def test_reranking_reorders_only_the_top_candidates():
-    store = VectorStore(fake_embedder(), collection="test-rerank")
+    store = VectorStore(fake_embedder(), namespace="test-rerank")
     try:
         plain = Retriever(ONTOLOGY, "hybrid+expansion", store=store)
         reranked = Retriever(ONTOLOGY, "hybrid+expansion+rerank", store=store, reranker=fake_reranker(), rerank_depth=5)
@@ -102,7 +108,7 @@ def test_methods_needing_a_model_require_it():
     with pytest.raises(ValueError, match="vector store"):
         Retriever(ONTOLOGY, "dense")
     with pytest.raises(ValueError, match="reranker"):
-        Retriever(ONTOLOGY, "hybrid+expansion+rerank", store=VectorStore(fake_embedder(), collection="unused"))
+        Retriever(ONTOLOGY, "hybrid+expansion+rerank", store=VectorStore(fake_embedder(), namespace="unused"))
 
 
 @pytest.mark.parametrize("method", ["bm25", "bm25+concept"])

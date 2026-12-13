@@ -3,7 +3,7 @@ import math
 import pytest
 
 from ippes.metrics import (
-    average_precision, classification_report, kendall_tau, ndcg_at_k, paired_randomization_test,
+    average_precision, classification_report, cohen_kappa, kendall_tau, ndcg_at_k, paired_randomization_test,
     precision_at_k, recall_at_k, reciprocal_rank)
 
 RANKING = ["a", "b", "c", "d"]
@@ -57,3 +57,8 @@ def test_paired_randomization_test_detects_a_consistent_difference():
 
     assert paired_randomization_test(better, worse) < 0.01
     assert paired_randomization_test(better, better) == 1.0
+
+
+def test_cohen_kappa_is_one_for_identical_labels_and_zero_at_chance():
+    assert cohen_kappa(["full", "partial", "absent"], ["full", "partial", "absent"]) == pytest.approx(1)
+    assert cohen_kappa(["full", "full", "partial", "partial"], ["full", "partial", "full", "partial"]) == pytest.approx(0)
