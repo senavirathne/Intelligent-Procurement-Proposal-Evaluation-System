@@ -104,3 +104,15 @@ def test_offering_a_service_on_request_is_not_a_pending_document():
     findings = rule_cross_check(CASE.bid("saffron"), saffron)
 
     assert not any(f.kind == "pending_document" and "p3a" in f.passage_ids for f in findings)
+
+
+def test_record_finding_accepts_none_for_a_general_finding():
+    chat = scripted(
+        [call("record_finding", kind="outlier", requirement_id="none", passage_ids=["p5a"],
+              statement="Lunch prices are about half those of the other bids.", severity="medium")],
+        "Done.",
+    )
+
+    run = agent(chat).run("ember")
+
+    assert [(f.kind, f.requirement_id) for f in run.findings] == [("outlier", None)]

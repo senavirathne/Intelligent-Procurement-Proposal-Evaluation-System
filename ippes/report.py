@@ -87,7 +87,7 @@ def _messages(results: list[BidResult], clarifications: list[Clarification], fin
     asks = "\n".join(f"- {c.bid_id} {c.requirement_id} [{c.risk_level}]: {c.gap}" for c in clarifications) or "- none"
     checks = "\n".join(f"- {f.bid_id} {f.kind} ({f.severity}): {f.statement} "
                        + " ".join(f"[{f.bid_id}:{p}]" for p in f.passage_ids) for f in findings) or "- none"
-    prompt = (f"Evaluation results:\n\n" + "\n\n".join(blocks)
+    prompt = ("Evaluation results:\n\n" + "\n\n".join(blocks)
               + f"\n\nOpen clarifications:\n{asks}\n\nCross-check findings:\n{checks}\n\n"
               "Write the briefing in Markdown with these sections: ## Summary (the ranking in two or three sentences), "
               "## Bidder assessments (strengths and weaknesses of each bidder with citations), ## Key risks, "

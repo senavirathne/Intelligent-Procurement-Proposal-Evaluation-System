@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 from pathlib import Path
 
 from ippes.models import CACHE_DIR, JsonCache, ModelUnavailable, digest
@@ -39,7 +40,11 @@ class ChatModel:
             return cached
         if self.client is None:
             raise ModelUnavailable(f"{self.model} reply is not cached and DEEPSEEK_API_KEY is not set")
-        response = self.client.chat.completions.create(**request, extra_body={"thinking": {"type": "disabled"}})
+        try:
+            response = self.client.chat.completions.create(**request, extra_body={"thinking": {"type": "disabled"}})
+        except Exception as error:  # network, quota or request errors: callers fall back to rules or templates
+            print(f"DeepSeek request failed: {type(error).__name__}: {error}", file=sys.stderr)
+            raise ModelUnavailable(f"DeepSeek request failed: {error}") from error
         choice = response.choices[0]
         reply = {
             "content": choice.message.content,

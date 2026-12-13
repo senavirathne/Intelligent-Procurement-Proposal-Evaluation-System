@@ -71,3 +71,14 @@ def test_parse_json_reads_fenced_or_plain_objects():
     assert parse_json('```json\n{"a": 1}\n```') == {"a": 1}
     assert parse_json("not json") is None
     assert parse_json(json.dumps([1, 2])) is None
+
+
+def test_api_errors_become_unavailable_so_callers_fall_back():
+    class Failing:
+        def create(self, **request):
+            raise RuntimeError("rate limited")
+
+    chat = ChatModel("deepseek-flash", JsonCache(None), client=client_with(Failing()))
+
+    with pytest.raises(ModelUnavailable, match="rate limited"):
+        chat.complete([{"role": "user", "content": "x"}])

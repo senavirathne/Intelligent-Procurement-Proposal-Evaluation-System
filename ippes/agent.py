@@ -180,7 +180,7 @@ def _tools(bid_ids: list[str], requirement_ids: list[str]) -> list[dict]:
                  {"bid_id": bid, "requirement_id": requirement}, ["bid_id", "requirement_id"]),
         function("record_finding", "Record a cross-check finding about the bidder under review.",
                  {"kind": {"type": "string", "enum": list(FINDING_KINDS)},
-                  "requirement_id": {"type": ["string", "null"], "enum": [*requirement_ids, None]},
+                  "requirement_id": {"type": "string", "enum": [*requirement_ids, "none"]},
                   "passage_ids": {"type": "array", "items": {"type": "string"}},
                   "statement": {"type": "string"},
                   "severity": {"type": "string", "enum": list(SEVERITIES)}},
