@@ -13,7 +13,7 @@ class ScriptedChat:
         self.live = True
 
     def complete(self, messages, tools=None, json_output=False):
-        self.requests.append({"messages": messages, "tools": tools, "json_output": json_output})
+        self.requests.append({"messages": list(messages), "tools": tools, "json_output": json_output})
         answer = self.reply(messages, tools)
         if answer is None:
             raise ModelUnavailable("scripted outage")

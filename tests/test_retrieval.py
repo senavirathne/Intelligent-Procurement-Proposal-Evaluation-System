@@ -126,3 +126,13 @@ def test_benchmark_skips_queries_without_relevant_passages():
     result = retrieval_benchmark(CASE, Retriever(ONTOLOGY, "bm25"))
 
     assert len(result["queries"]) == 30
+
+
+def test_free_text_search_returns_the_top_passages_of_one_bid():
+    retriever = Retriever(ONTOLOGY, "bm25+expansion")
+    index = retriever.index(CASE.bid("palmyra"))
+
+    hits = retriever.search(index, "fuel surcharge diesel", k=2)
+
+    assert [h.passage.id for h in hits][0] == "p6a"
+    assert len(hits) == 2

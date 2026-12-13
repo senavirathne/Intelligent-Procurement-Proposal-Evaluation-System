@@ -108,6 +108,17 @@ class Retriever:
         hits = _sorted_hits(index.bid.passages, self._fuse(signals), signals)
         return self._rerank(query, hits) if self.method.rerank else hits
 
+    def search(self, index: BidIndex, query: str, k: int = 4) -> list[Hit]:
+        """Free-text search within one bid: BM25, plus dense search and re-ranking when configured."""
+        signals = {"bm25": index.lexical(query)}
+        if self.method.dense:
+            nearest = self.store.search(index.bid.id, query, self.dense_depth)
+            signals["dense"] = [nearest.get(p.id) for p in index.bid.passages]
+        fused = signals["bm25"] if len(signals) == 1 else reciprocal_rank_fusion(list(signals.values()))
+        hits = _sorted_hits(index.bid.passages, fused, signals)
+        hits = self._rerank(query, hits) if self.method.rerank else hits
+        return hits[:k]
+
     def _fuse(self, signals: dict[str, list[float | None]]) -> list[float]:
         if len(signals) == 1:
             return [-1.0 if v is None else v for v in next(iter(signals.values()))]
