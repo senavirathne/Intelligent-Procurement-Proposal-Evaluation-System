@@ -1,6 +1,6 @@
 # Benchmark results
 
-Embedding model `BAAI/bge-small-en-v1.5`, re-ranker `cross-encoder/ms-marco-MiniLM-L-6-v2`.
+Embedding `BAAI/bge-small-en-v1.5`, re-ranker `cross-encoder/ms-marco-MiniLM-L-6-v2`, LLM `deepseek-flash`.
 
 ## Retrieval: Rubric wording (30 queries)
 
@@ -9,6 +9,10 @@ Embedding model `BAAI/bge-small-en-v1.5`, re-ranker `cross-encoder/ms-marco-Mini
 | bm25 | 1.0000 | 0.3444 | 0.9500 | 0.9500 | 1.0000 | 0.9605 | 0.9616 | 0.9616 |  |
 | bm25+concept | 1.0000 | 0.3444 | 0.9500 | 0.9500 | 1.0000 | 0.9605 | 0.9616 | 0.9616 | 1.0 |
 | bm25+expansion | 1.0000 | 0.3556 | 0.9611 | 0.9611 | 1.0000 | 0.9662 | 0.9694 | 0.9694 | 1.0 |
+| dense | 0.8667 | 0.3333 | 0.9333 | 0.9500 | 0.9233 | 0.9219 | 0.9153 | 0.9232 | 0.126 |
+| hybrid | 0.9333 | 0.3444 | 0.9500 | 0.9500 | 0.9667 | 0.9505 | 0.9483 | 0.9483 | 0.2471 |
+| hybrid+expansion | 0.9333 | 0.3556 | 0.9611 | 0.9611 | 0.9667 | 0.9553 | 0.9561 | 0.9561 | 1.0 |
+| hybrid+expansion+rerank | 1.0000 | 0.3556 | 0.9611 | 0.9722 | 1.0000 | 0.9747 | 0.9694 | 0.9762 | 0.4918 |
 
 ## Retrieval: Reworded queries (60 queries)
 
@@ -17,8 +21,12 @@ Embedding model `BAAI/bge-small-en-v1.5`, re-ranker `cross-encoder/ms-marco-Mini
 | bm25 | 0.5833 | 0.2833 | 0.7667 | 0.8444 | 0.7171 | 0.6945 | 0.6924 | 0.7268 |  |
 | bm25+concept | 0.8833 | 0.3500 | 0.9556 | 0.9556 | 0.9361 | 0.8999 | 0.9181 | 0.9181 | 0.0001 |
 | bm25+expansion | 1.0000 | 0.3556 | 0.9611 | 0.9667 | 1.0000 | 0.9685 | 0.9694 | 0.9724 | 0.0001 |
+| dense | 0.8333 | 0.3444 | 0.9417 | 0.9639 | 0.9097 | 0.8864 | 0.8971 | 0.9073 | 0.0003 |
+| hybrid | 0.7333 | 0.3167 | 0.8583 | 0.9528 | 0.8342 | 0.8079 | 0.8054 | 0.8451 | 0.0001 |
+| hybrid+expansion | 0.9833 | 0.3611 | 0.9667 | 0.9750 | 0.9917 | 0.9728 | 0.9716 | 0.9760 | 0.0001 |
+| hybrid+expansion+rerank | 0.7667 | 0.3500 | 0.9167 | 0.9722 | 0.8635 | 0.8529 | 0.8601 | 0.8843 | 0.0001 |
 
-Not yet cached: dense, hybrid, hybrid+expansion, hybrid+expansion+rerank
+Not yet cached: llm judge
 
 ## Grading against the reference
 
