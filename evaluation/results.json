@@ -286,15 +286,16 @@
       ]
     },
     "rules": {
-      "findings": 14,
-      "issues_found": 9,
+      "findings": 11,
+      "issues_found": 8,
       "issues": 15,
-      "recall": 0.6,
-      "findings_matching_an_issue": 12,
+      "recall": 0.5333,
+      "findings_matching_an_issue": 11,
       "missed": [
         "Only one institutional client for the qualifying period.",
         "Relies on CBS for crockery and chafing dishes.",
         "Delivery van shows a shortened trading name, not the registered entity.",
+        "Buffet service is excluded.",
         "Different lunch prices within one category and a sixty-day price validity.",
         "Lunch at LKR 610-720 is far below the other bids' LKR 1,090-1,250.",
         "One consolidated monthly invoice instead of per-programme invoices within a week."

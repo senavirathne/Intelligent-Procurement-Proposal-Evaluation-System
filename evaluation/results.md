@@ -34,34 +34,21 @@ Not yet cached: llm judge, agent
 |---|---|---|---|---|
 | rules | 1.0000 | 1.0000 | 0.0 | 1.0 |
 
-## Clarifications
-
-19 drafted (template: 19); risk high: 5, low: 4, medium: 10. 13 of 19 questions cite the bid's own passages; 0 name another bidder.
-
-## Cross-check against known issues
-
-| Source | Findings | Issues found | Recall | Findings matching an issue |
-|---|---|---|---|---|
-| agent | 0 | 0 / 15 | 0.0 | 0 |
-| rules | 14 | 9 / 15 | 0.6 | 12 |
-
-Agent runs: saffron unavailable (0 steps), palmyra unavailable (0 steps), ember unavailable (0 steps)
-
-## Clarifications
-
-19 drafted (template: 19); risk high: 5, low: 4, medium: 10. 13 of 19 questions cite the bid's own passages; 0 name another bidder.
-
-## Cross-check against known issues
-
-| Source | Findings | Issues found | Recall | Findings matching an issue |
-|---|---|---|---|---|
-| agent | 0 | 0 / 15 | 0.0 | 0 |
-| rules | 14 | 9 / 15 | 0.6 | 12 |
-
-Agent runs: saffron unavailable (0 steps), palmyra unavailable (0 steps), ember unavailable (0 steps)
-
 | Bid | Reference | rules |
 |---|---|---|
 | saffron | 96.0 | 96.0 |
 | palmyra | 70.0 | 70.0 |
 | ember | 28.5 | 28.5 |
+
+## Clarifications
+
+19 drafted (template: 19); risk high: 5, low: 4, medium: 10. 13 of 19 questions cite the bid's own passages; 0 name another bidder.
+
+## Cross-check against known issues
+
+| Source | Findings | Issues found | Recall | Findings matching an issue |
+|---|---|---|---|---|
+| agent | 0 | 0 / 15 | 0.0 | 0 |
+| rules | 11 | 8 / 15 | 0.5333 | 11 |
+
+Agent runs: saffron unavailable (0 steps), palmyra unavailable (0 steps), ember unavailable (0 steps)

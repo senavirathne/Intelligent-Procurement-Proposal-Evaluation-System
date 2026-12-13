@@ -1,7 +1,7 @@
 ## Ranking
 
-1. Saffron Table: 96.0 / 100 (11 fully met, 1 partially met, 0 not addressed)
-2. Palmyra Kitchens: 70.0 / 100 (5 fully met, 7 partially met, 0 not addressed)
+1. Saffron Table: 96 / 100 (11 fully met, 1 partially met, 0 not addressed)
+2. Palmyra Kitchens: 70 / 100 (5 fully met, 7 partially met, 0 not addressed)
 3. Ember & Grain: 28.5 / 100 (1 fully met, 5 partially met, 6 not addressed)
 
 ## Saffron Table
@@ -34,10 +34,10 @@
 
 ## High-risk clarifications
 
-- ember E4: Could you provide the local inspector’s certificate, premises address and validity dates? No supporting passage was identified in your proposal. Tender p.3, Invitation 9(ix).
-- ember E2: Could you provide dated service records for both institutional clients? No supporting passage was identified in your proposal. Tender p.5, Invitation 1.1 and 9(ii), Annex I.
-- ember C3: Could you identify all three year ends and supply their auditor opinions? No supporting passage was identified in your proposal. Tender p.3, Invitation 8 and 9(viii).
-- ember S4: Could you identify the security recipient and the submission deadline before deployment? No supporting passage was identified in your proposal. Tender p.8, Annex II 1.2(vii–viii).
-- ember C2: Could you provide the instrument showing amount, issuer, beneficiary, expiry and availability at opening? No supporting passage was identified in your proposal. Tender p.1, Invitation 4 and Annex IV.
+- Ember & Grain, E4: Could you provide the local inspector’s certificate, premises address and validity dates? No supporting passage was identified in your proposal. Tender p.3, Invitation 9(ix).
+- Ember & Grain, E2: Could you provide dated service records for both institutional clients? No supporting passage was identified in your proposal. Tender p.5, Invitation 1.1 and 9(ii), Annex I.
+- Ember & Grain, C3: Could you identify all three year ends and supply their auditor opinions? No supporting passage was identified in your proposal. Tender p.3, Invitation 8 and 9(viii).
+- Ember & Grain, S4: Could you identify the security recipient and the submission deadline before deployment? No supporting passage was identified in your proposal. Tender p.8, Annex II 1.2(vii–viii).
+- Ember & Grain, C2: Could you provide the instrument showing amount, issuer, beneficiary, expiry and availability at opening? No supporting passage was identified in your proposal. Tender p.1, Invitation 4 and Annex IV.
 
 _The ranking reflects documented compliance under the coursework weights. The decision remains with the evaluation committee, which must verify original documents, inspect premises and compare costs._
