@@ -1,5 +1,6 @@
 """Ranked-retrieval, classification and ranking-agreement metrics."""
 import math
+import random
 from collections.abc import Sequence
 
 from ippes.case import GRADES
@@ -84,6 +85,19 @@ def kendall_tau(a: Sequence[float], b: Sequence[float]) -> float:
                 discordant += 1
     denominator = math.sqrt((concordant + discordant + ties_a) * (concordant + discordant + ties_b))
     return (concordant - discordant) / denominator if denominator else 0.0
+
+
+def paired_randomization_test(a: Sequence[float], b: Sequence[float], iterations: int = 10000, seed: int = 0) -> float:
+    """Two-sided p-value for the mean per-query difference, flipping the sign of each pair at random."""
+    differences = [x - y for x, y in zip(a, b, strict=True)]
+    observed = abs(sum(differences))
+    if observed == 0:
+        return 1.0
+    rng = random.Random(seed)
+    extreme = sum(
+        abs(sum(d if rng.random() < 0.5 else -d for d in differences)) >= observed - 1e-12
+        for _ in range(iterations))
+    return (extreme + 1) / (iterations + 1)
 
 
 def mean(values: Sequence[float]) -> float:

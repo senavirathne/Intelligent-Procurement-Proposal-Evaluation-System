@@ -1,62 +1,124 @@
 {
-  "queries": 36,
-  "positiveQueries": 30,
-  "emptyQueries": 6,
+  "models": {
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
   "retrieval": {
-    "bm25": {
-      "precisionAt3": 0.3444,
-      "recallAt3": 0.95,
-      "MAP": 0.9605,
-      "nDCGAt3": 0.9616
+    "rubric": {
+      "bm25": {
+        "P@1": 1.0,
+        "P@3": 0.3444,
+        "R@3": 0.95,
+        "R@5": 0.95,
+        "MRR": 1.0,
+        "MAP": 0.9605,
+        "nDCG@3": 0.9616,
+        "nDCG@5": 0.9616
+      },
+      "bm25+concept": {
+        "P@1": 1.0,
+        "P@3": 0.3444,
+        "R@3": 0.95,
+        "R@5": 0.95,
+        "MRR": 1.0,
+        "MAP": 0.9605,
+        "nDCG@3": 0.9616,
+        "nDCG@5": 0.9616
+      },
+      "bm25+expansion": {
+        "P@1": 1.0,
+        "P@3": 0.3556,
+        "R@3": 0.9611,
+        "R@5": 0.9611,
+        "MRR": 1.0,
+        "MAP": 0.9662,
+        "nDCG@3": 0.9694,
+        "nDCG@5": 0.9694
+      }
     },
-    "hybrid": {
-      "precisionAt3": 0.3444,
-      "recallAt3": 0.95,
-      "MAP": 0.9605,
-      "nDCGAt3": 0.9616
+    "reworded": {
+      "bm25": {
+        "P@1": 0.5833,
+        "P@3": 0.2833,
+        "R@3": 0.7667,
+        "R@5": 0.8444,
+        "MRR": 0.7171,
+        "MAP": 0.6945,
+        "nDCG@3": 0.6924,
+        "nDCG@5": 0.7268
+      },
+      "bm25+concept": {
+        "P@1": 0.8833,
+        "P@3": 0.35,
+        "R@3": 0.9556,
+        "R@5": 0.9556,
+        "MRR": 0.9361,
+        "MAP": 0.8999,
+        "nDCG@3": 0.9181,
+        "nDCG@5": 0.9181
+      },
+      "bm25+expansion": {
+        "P@1": 1.0,
+        "P@3": 0.3556,
+        "R@3": 0.9611,
+        "R@5": 0.9667,
+        "MRR": 1.0,
+        "MAP": 0.9685,
+        "nDCG@3": 0.9694,
+        "nDCG@5": 0.9724
+      }
     }
   },
-  "accuracy": 1,
-  "macroF1": 1,
-  "confusion": {
-    "full": {
-      "full": 17,
-      "partial": 0,
-      "absent": 0
+  "significance": {
+    "rubric": {
+      "bm25+concept": 1.0,
+      "bm25+expansion": 1.0
     },
-    "partial": {
-      "full": 0,
-      "partial": 13,
-      "absent": 0
-    },
-    "absent": {
-      "full": 0,
-      "partial": 0,
-      "absent": 6
+    "reworded": {
+      "bm25+concept": 0.0001,
+      "bm25+expansion": 0.0001
     }
   },
-  "scoreMAE": 0,
-  "concordantPairs": 3,
-  "totalPairs": 3,
-  "ranks": [
-    {
-      "id": "saffron",
-      "bid": "Saffron Table",
-      "predicted": 96,
-      "reference": 96
-    },
-    {
-      "id": "palmyra",
-      "bid": "Palmyra Kitchens",
-      "predicted": 70,
-      "reference": 70
-    },
-    {
-      "id": "ember",
-      "bid": "Ember & Grain",
-      "predicted": 28.5,
-      "reference": 28.5
-    }
+  "unavailable": [
+    "dense",
+    "hybrid",
+    "hybrid+expansion",
+    "hybrid+expansion+rerank"
   ],
-  "errors": []
+  "assessment": {
+    "rules": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "confusion": {
+        "full": {
+          "full": 17,
+          "partial": 0,
+          "absent": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 13,
+          "absent": 0
+        },
+        "absent": {
+          "full": 0,
+          "partial": 0,
+          "absent": 6
+        }
+      },
+      "scores": {
+        "saffron": 96.0,
+        "palmyra": 70.0,
+        "ember": 28.5
+      },
+      "reference_scores": {
+        "saffron": 96.0,
+        "palmyra": 70.0,
+        "ember": 28.5
+      },
+      "score_mae": 0.0,
+      "kendall_tau": 1.0,
+      "errors": []
+    }
+  }
 }

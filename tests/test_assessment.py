@@ -1,9 +1,10 @@
 from ippes.assessment import RuleAssessor, evaluate, grade_from
 from ippes.case import load_case
-from ippes.retrieval import ConceptMatcher
+from ippes.ontology import Ontology
+from ippes.retrieval import Retriever
 
 CASE = load_case()
-ASSESSOR = RuleAssessor(ConceptMatcher.from_rubric(CASE.rubric), method="bm25+concept")
+ASSESSOR = RuleAssessor(Retriever(Ontology.load(), "bm25+concept"))
 
 
 def test_grade_is_absent_without_any_supported_check():

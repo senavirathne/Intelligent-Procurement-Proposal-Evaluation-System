@@ -5,8 +5,11 @@ import math
 from dataclasses import dataclass, field
 
 from ippes.bm25 import BM25
-from ippes.case import Bid, Passage, Requirement, Rubric
+from ippes.case import Bid, Passage, Requirement
+from ippes.models import Reranker
+from ippes.ontology import ConceptMatcher, Ontology
 from ippes.text import normalize
+from ippes.vectorstore import VectorStore
 
 
 @dataclass(frozen=True)
@@ -16,26 +19,28 @@ class Hit:
     signals: dict[str, float] = field(default_factory=dict)
 
 
-class ConceptMatcher:
-    """Counts how many labels of each requirement concept a text mentions."""
+@dataclass(frozen=True)
+class Method:
+    lexical: str | None = "bm25"  # "bm25", "expanded" (ontology labels added) or None
+    dense: bool = False
+    concept: bool = False
+    rerank: bool = False
 
-    def __init__(self, labels: dict[str, list[str]]):
-        self.requirement_ids = list(labels)
-        self.labels = [[normalize(label) for label in labels[r]] for r in self.requirement_ids]
 
-    @classmethod
-    def from_rubric(cls, rubric: Rubric) -> ConceptMatcher:
-        return cls({r.id: list(r.aliases) for r in rubric.requirements})
-
-    def position(self, requirement_id: str) -> int:
-        return self.requirement_ids.index(requirement_id)
-
-    def counts(self, normalized_text: str) -> list[int]:
-        return [sum(label in normalized_text for label in labels) for labels in self.labels]
+# Each step of the ablation adds one component. "bm25+concept" is the previous JavaScript hybrid.
+METHODS = {
+    "bm25": Method(),
+    "bm25+concept": Method(concept=True),
+    "bm25+expansion": Method(lexical="expanded"),
+    "dense": Method(lexical=None, dense=True),
+    "hybrid": Method(dense=True),
+    "hybrid+expansion": Method(lexical="expanded", dense=True),
+    "hybrid+expansion+rerank": Method(lexical="expanded", dense=True, rerank=True),
+}
 
 
 class BidIndex:
-    """Searchable view of one bid. Every signal is computed within the bid, so evidence never crosses bids."""
+    """Lexical and concept signals for one bid. Signals are computed within the bid, so evidence never crosses bids."""
 
     def __init__(self, bid: Bid, concepts: ConceptMatcher):
         self.bid = bid
@@ -61,19 +66,67 @@ class BidIndex:
         return [counts[position] > 0 for counts in self.concept_counts]
 
 
-METHODS = ("bm25", "bm25+concept")
+class Retriever:
+    def __init__(self, ontology: Ontology, method: str = "bm25", store: VectorStore | None = None,
+                 reranker: Reranker | None = None, rerank_depth: int = 10):
+        if method not in METHODS:
+            raise ValueError(f"Unknown retrieval method {method!r}; choose one of {list(METHODS)}")
+        self.name, self.method = method, METHODS[method]
+        if self.method.dense and store is None:
+            raise ValueError(f"{method} needs a vector store")
+        if self.method.rerank and reranker is None:
+            raise ValueError(f"{method} needs a reranker")
+        self.ontology, self.store, self.reranker, self.rerank_depth = ontology, store, reranker, rerank_depth
+        self.concepts = ontology.concept_matcher()
+
+    def index(self, bid: Bid) -> BidIndex:
+        if self.method.dense:
+            self.store.add(bid)
+        return BidIndex(bid, self.concepts)
+
+    def lexical_query(self, requirement: Requirement, query: str | None = None) -> str:
+        query = query or requirement.query
+        if self.method.lexical == "expanded":
+            return f"{query} {self.ontology.expansion(requirement.id)}"
+        return query
+
+    def rank(self, index: BidIndex, requirement: Requirement, query: str | None = None) -> list[Hit]:
+        """Order the bid's passages for a requirement. A query replaces the requirement's own wording."""
+        query = query or requirement.query
+        signals = {}
+        if self.method.lexical:
+            signals["bm25"] = index.lexical(self.lexical_query(requirement, query))
+        if self.method.dense:
+            similarity = self.store.similarities(index.bid.id, query)
+            signals["dense"] = [similarity[p.id] for p in index.bid.passages]
+        if self.method.concept:
+            signals["concept"] = index.concept(requirement.id)
+        hits = _sorted_hits(index.bid.passages, self._fuse(signals), signals)
+        return self._rerank(query, hits) if self.method.rerank else hits
+
+    def _fuse(self, signals: dict[str, list[float]]) -> list[float]:
+        if len(signals) == 1:
+            return next(iter(signals.values()))
+        if self.method.concept:
+            return [0.55 * b + 0.45 * c for b, c in zip(signals["bm25"], signals["concept"])]
+        return reciprocal_rank_fusion(list(signals.values()))
+
+    def _rerank(self, query: str, hits: list[Hit]) -> list[Hit]:
+        top, rest = hits[:self.rerank_depth], hits[self.rerank_depth:]
+        scores = self.reranker.scores(query, [h.passage.text for h in top])
+        rescored = [Hit(h.passage, h.score, {**h.signals, "rerank": s}) for h, s in zip(top, scores)]
+        order = sorted(range(len(top)), key=lambda i: -scores[i])
+        return [rescored[i] for i in order] + rest
 
 
-def rank(index: BidIndex, requirement: Requirement, method: str = "bm25") -> list[Hit]:
-    signals = {"bm25": index.lexical(requirement.query)}
-    if method == "bm25":
-        fused = signals["bm25"]
-    elif method == "bm25+concept":
-        signals["concept"] = index.concept(requirement.id)
-        fused = [0.55 * b + 0.45 * c for b, c in zip(signals["bm25"], signals["concept"])]
-    else:
-        raise ValueError(f"Unknown retrieval method {method!r}; choose one of {METHODS}")
-    return _sorted_hits(index.bid.passages, fused, signals)
+def reciprocal_rank_fusion(signal_lists: list[list[float]], k: int = 60) -> list[float]:
+    """Sum of 1 / (k + rank) across signals; ties take the earlier position."""
+    fused = [0.0] * len(signal_lists[0])
+    for values in signal_lists:
+        order = sorted(range(len(values)), key=lambda i: (-values[i], i))
+        for rank, i in enumerate(order, start=1):
+            fused[i] += 1 / (k + rank)
+    return fused
 
 
 def _sorted_hits(passages, fused, signals) -> list[Hit]:

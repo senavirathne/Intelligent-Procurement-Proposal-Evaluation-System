@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Protocol
 
 from ippes.case import GRADE_CREDIT, GRADES, Bid, Passage, Requirement, Rubric
-from ippes.retrieval import BidIndex, ConceptMatcher, Hit, rank
+from ippes.retrieval import BidIndex, Hit, Retriever
 from ippes.rules import qualifications, recognized
 from ippes.scoring import competition_ranks
 
@@ -76,15 +76,15 @@ class RuleAssessor:
 
     name = "rules"
 
-    def __init__(self, concepts: ConceptMatcher, method: str = "bm25+concept", depth: int = 5):
-        self.concepts, self.method, self.depth = concepts, method, depth
+    def __init__(self, retriever: Retriever, depth: int = 5):
+        self.retriever, self.depth = retriever, depth
 
     def assess_bid(self, bid: Bid, rubric: Rubric) -> list[Finding]:
-        index = BidIndex(bid, self.concepts)
+        index = self.retriever.index(bid)
         return [self.assess(index, r) for r in rubric.requirements]
 
     def assess(self, index: BidIndex, requirement: Requirement) -> Finding:
-        hits = rank(index, requirement, self.method)
+        hits = self.retriever.rank(index, requirement)
         anchored = index.anchored(requirement.id)
         position_of = {p.id: i for i, p in enumerate(index.bid.passages)}
         evidence = []

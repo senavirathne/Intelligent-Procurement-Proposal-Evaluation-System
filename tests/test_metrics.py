@@ -3,8 +3,8 @@ import math
 import pytest
 
 from ippes.metrics import (
-    average_precision, classification_report, kendall_tau, ndcg_at_k, precision_at_k,
-    recall_at_k, reciprocal_rank)
+    average_precision, classification_report, kendall_tau, ndcg_at_k, paired_randomization_test,
+    precision_at_k, recall_at_k, reciprocal_rank)
 
 RANKING = ["a", "b", "c", "d"]
 
@@ -49,3 +49,11 @@ def test_classification_report_counts_confusion_and_macro_f1():
 def test_kendall_tau_is_one_for_identical_order_and_minus_one_for_reversed():
     assert kendall_tau([3, 2, 1], [30, 20, 10]) == pytest.approx(1)
     assert kendall_tau([3, 2, 1], [10, 20, 30]) == pytest.approx(-1)
+
+
+def test_paired_randomization_test_detects_a_consistent_difference():
+    better = [0.9] * 12
+    worse = [0.1] * 12
+
+    assert paired_randomization_test(better, worse) < 0.01
+    assert paired_randomization_test(better, better) == 1.0
