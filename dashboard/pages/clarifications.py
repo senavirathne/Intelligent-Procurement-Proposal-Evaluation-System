@@ -34,7 +34,7 @@ def render() -> None:
                     f"{risk_label(item.risk_level)} <span class='ippes-note'>&nbsp;{item.points_at_stake:g} points at stake</span>")
             st.markdown(item.gap)
             for q in item.questions:
-                cites = f" (refers to {', '.join(q.cites)})" if q.cites else ""
+                cites = f" (refers to {', '.join(q.cites)})" if q.cites and item.source == "llm" else ""
                 st.markdown(f"> {q.text}{cites}")
             if st.button("Open the evidence", key=f"ev-{item.bid_id}-{item.requirement_id}", type="tertiary"):
                 state.select(item.bid_id, item.requirement_id)

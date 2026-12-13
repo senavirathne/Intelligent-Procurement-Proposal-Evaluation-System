@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Public Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1d2a36">
+  <title>IPPES architecture: indexing, retrieval-augmented grading and explanation</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6673"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #c9d0d8; stroke-width: 1.2; rx: 8; }
+      .llm { fill: #eef0fa; stroke: #4b3c8f; stroke-width: 1.4; rx: 8; }
+      .lane { fill: #f6f7f9; stroke: none; rx: 12; }
+      .title { font-weight: 700; font-size: 14px; }
+      .label { font-size: 12px; fill: #5b6673; }
+      .lanehead { font-weight: 700; font-size: 12px; fill: #4b3c8f; letter-spacing: .02em; }
+      .flow { stroke: #5b6673; stroke-width: 1.4; fill: none; marker-end: url(#arrow); }
+      .cache { stroke: #4b3c8f; stroke-width: 1.2; fill: none; stroke-dasharray: 5 4; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" fill="#ffffff"/>
+
+  <!-- Lanes -->
+  <rect class="lane" x="16" y="16" width="270" height="560"/>
+  <text class="lanehead" x="32" y="42">Inputs</text>
+  <rect class="lane" x="300" y="16" width="290" height="560"/>
+  <text class="lanehead" x="316" y="42">Indexing, one bid at a time</text>
+  <rect class="lane" x="604" y="16" width="290" height="560"/>
+  <text class="lanehead" x="620" y="42">Retrieval-augmented grading</text>
+  <rect class="lane" x="908" y="16" width="276" height="560"/>
+  <text class="lanehead" x="924" y="42">Explanation and review</text>
+
+  <!-- Inputs -->
+  <rect class="box" x="32" y="62" width="238" height="92"/>
+  <text class="title" x="46" y="86">RFP rubric</text>
+  <text class="label" x="46" y="106">12 numbered requirements, weights,</text>
+  <text class="label" x="46" y="122">conditions and tender clauses</text>
+  <text class="label" x="46" y="138">data/rubric.json</text>
+
+  <rect class="box" x="32" y="170" width="238" height="92"/>
+  <text class="title" x="46" y="194">Capability ontology</text>
+  <text class="label" x="46" y="214">SKOS concepts, labels, categories,</text>
+  <text class="label" x="46" y="230">requirement mapping (RDFLib)</text>
+  <text class="label" x="46" y="246">data/ontology.ttl</text>
+
+  <rect class="box" x="32" y="278" width="238" height="108"/>
+  <text class="title" x="46" y="302">Vendor proposals</text>
+  <text class="label" x="46" y="322">PDF, TXT or JSON, split into</text>
+  <text class="label" x="46" y="338">page-addressed passages</text>
+  <text class="label" x="46" y="354">ippes/ingest.py</text>
+  <text class="label" x="46" y="370">3 case bids, uploads per session</text>
+
+  <rect class="box" x="32" y="402" width="238" height="92"/>
+  <text class="title" x="46" y="426">Reference judgments</text>
+  <text class="label" x="46" y="446">36 grades, relevant passages,</text>
+  <text class="label" x="46" y="462">60 reworded queries, 15 issues</text>
+  <text class="label" x="46" y="478">evaluation/*.json</text>
+
+  <!-- Indexing -->
+  <rect class="box" x="316" y="62" width="258" height="92"/>
+  <text class="title" x="330" y="86">BM25 index per bid</text>
+  <text class="label" x="330" y="106">k1 = 1.2, b = 0.75; document</text>
+  <text class="label" x="330" y="122">frequency from that bid only</text>
+  <text class="label" x="330" y="138">ippes/bm25.py</text>
+
+  <rect class="box" x="316" y="170" width="258" height="108"/>
+  <text class="title" x="330" y="194">Dense embeddings</text>
+  <text class="label" x="330" y="214">BAAI/bge-small-en-v1.5 (384-d),</text>
+  <text class="label" x="330" y="230">unit-normalised; queries carry the</text>
+  <text class="label" x="330" y="246">retrieval instruction</text>
+  <text class="label" x="330" y="262">ippes/models.py</text>
+
+  <rect class="box" x="316" y="294" width="258" height="92"/>
+  <text class="title" x="330" y="318">Chroma vector store</text>
+  <text class="label" x="330" y="338">one cosine HNSW collection per bid:</text>
+  <text class="label" x="330" y="354">no search can cross bids</text>
+  <text class="label" x="330" y="370">ippes/vectorstore.py</text>
+
+  <rect class="box" x="316" y="402" width="258" height="92"/>
+  <text class="title" x="330" y="426">Concept tagging</text>
+  <text class="label" x="330" y="446">passages matched to ontology</text>
+  <text class="label" x="330" y="462">capabilities (scored and unscored)</text>
+  <text class="label" x="330" y="478">ippes/ontology.py</text>
+
+  <!-- Grading -->
+  <rect class="box" x="620" y="62" width="258" height="108"/>
+  <text class="title" x="634" y="86">Hybrid retrieval</text>
+  <text class="label" x="634" y="106">query = requirement + ontology labels;</text>
+  <text class="label" x="634" y="122">BM25 and dense top-10 fused by</text>
+  <text class="label" x="634" y="138">reciprocal rank (k = 60); re-ranker</text>
+  <text class="label" x="634" y="154">evaluated, off by default</text>
+
+  <rect class="llm" x="620" y="186" width="258" height="108"/>
+  <text class="title" x="634" y="210">DeepSeek RAG judge</text>
+  <text class="label" x="634" y="230">top 6 passages + conditions; each</text>
+  <text class="label" x="634" y="246">condition met, contradicted or not</text>
+  <text class="label" x="634" y="262">met, with an exact quote (JSON)</text>
+  <text class="label" x="634" y="278">ippes/judge.py</text>
+
+  <rect class="box" x="620" y="310" width="258" height="92"/>
+  <text class="title" x="634" y="334">Grounding check</text>
+  <text class="label" x="634" y="354">quote must occur in a retrieved</text>
+  <text class="label" x="634" y="370">passage of this bid; otherwise the</text>
+  <text class="label" x="634" y="386">condition earns nothing</text>
+
+  <rect class="box" x="620" y="418" width="258" height="92"/>
+  <text class="title" x="634" y="442">Grade and weighted score</text>
+  <text class="label" x="634" y="462">full = weight, partial = half,</text>
+  <text class="label" x="634" y="478">absent = 0; ranks share ties</text>
+  <text class="label" x="634" y="494">rule checks grade when no reply</text>
+
+  <!-- Explanation -->
+  <rect class="llm" x="924" y="62" width="244" height="92"/>
+  <text class="title" x="938" y="86">Gaps and clarifications</text>
+  <text class="label" x="938" y="106">risk level and questions drafted</text>
+  <text class="label" x="938" y="122">from one bid's passages only</text>
+  <text class="label" x="938" y="138">ippes/clarify.py</text>
+
+  <rect class="llm" x="924" y="170" width="244" height="108"/>
+  <text class="title" x="938" y="194">Agentic cross-check</text>
+  <text class="label" x="938" y="214">tool loop: search_bid,</text>
+  <text class="label" x="938" y="230">get_assessment, record_finding;</text>
+  <text class="label" x="938" y="246">findings must cite passages</text>
+  <text class="label" x="938" y="262">ippes/agent.py</text>
+
+  <rect class="llm" x="924" y="294" width="244" height="92"/>
+  <text class="title" x="938" y="318">Committee briefing</text>
+  <text class="label" x="938" y="338">LLM summary; citations not naming</text>
+  <text class="label" x="938" y="354">a real passage are removed</text>
+  <text class="label" x="938" y="370">ippes/report.py</text>
+
+  <rect class="box" x="924" y="402" width="244" height="108"/>
+  <text class="title" x="938" y="426">Knowledge graph</text>
+  <text class="label" x="938" y="446">requirements, capabilities, bids,</text>
+  <text class="label" x="938" y="462">passages; evidence edges carry</text>
+  <text class="label" x="938" y="478">the grade; RDF (Turtle) export</text>
+  <text class="label" x="938" y="494">ippes/graph.py</text>
+
+  <!-- Flows -->
+  <path class="flow" d="M270,330 H316"/>
+  <path class="flow" d="M290,330 V108 H316"/>
+  <path class="flow" d="M290,330 V224 H316"/>
+  <path class="flow" d="M445,278 V294"/>
+  <path class="flow" d="M270,216 C285,216 290,448 316,448"/>
+  <path class="flow" d="M574,108 H620"/>
+  <path class="flow" d="M574,340 C598,340 598,130 620,130"/>
+  <path class="flow" d="M270,80 H292 V54 H700 V60"/>
+  <path class="flow" d="M749,170 V186"/>
+  <path class="flow" d="M749,294 V310"/>
+  <path class="flow" d="M749,402 V418"/>
+  <path class="flow" d="M878,464 C900,464 900,108 924,108"/>
+  <path class="flow" d="M878,464 C905,464 905,224 924,224"/>
+  <path class="flow" d="M878,464 C910,464 910,340 924,340"/>
+  <path class="flow" d="M878,464 H924"/>
+
+  <!-- Bottom: dashboard, cache and benchmark -->
+  <rect class="box" x="16" y="596" width="560" height="148"/>
+  <text class="title" x="32" y="622">Model cache: data/model-cache</text>
+  <text class="label" x="32" y="644">Embeddings, re-ranker scores and DeepSeek replies, keyed by a SHA-256 digest of the request.</text>
+  <text class="label" x="32" y="662">GitHub Actions runs the models once (precompute.yml) and commits the cache; tests, the</text>
+  <text class="label" x="32" y="680">benchmark and the public dashboard replay it, so every number reproduces offline.</text>
+  <text class="label" x="32" y="704">Benchmark (ippes/evaluate.py): P@k, R@k, MRR, MAP, nDCG, paired randomisation tests;</text>
+  <text class="label" x="32" y="722">accuracy, macro F1, Cohen's kappa, score MAE, Kendall tau; cross-check recall.</text>
+
+  <rect class="box" x="592" y="596" width="592" height="148"/>
+  <text class="title" x="608" y="622">Streamlit dashboard (Hugging Face Spaces)</text>
+  <text class="label" x="608" y="644">Overview with compliance ledger, evidence with highlighted quotes, side-by-side comparison,</text>
+  <text class="label" x="608" y="662">clarification queue, cross-check traces, knowledge graph and capability map, committee</text>
+  <text class="label" x="608" y="680">briefing, evaluation results, document upload. Uploaded bids stay in the session.</text>
+  <text class="label" x="608" y="704">app.py, dashboard/</text>
+
+  <path class="flow" d="M749,512 V594"/>
+  <path class="flow" d="M1046,512 V594"/>
+  <path class="cache" d="M445,496 V594"/>
+  <text class="label" x="452" y="560">cached outputs</text>
+</svg>

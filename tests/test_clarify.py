@@ -73,3 +73,16 @@ def test_prompt_contains_only_the_bid_being_asked():
     prompt = chat.requests[0]["messages"][-1]["content"]
     assert "PK-G-09" in prompt and "ST-BG-04" not in prompt
     assert "Saffron" not in prompt
+
+
+def test_template_gap_names_where_the_offer_is_qualified():
+    clarification = ClarificationWriter.template(RESULTS["palmyra"].finding("C1"))
+
+    assert clarification.gap == "Firm, tax-inclusive rates: the offer is qualified on p.6 (p6a)."
+
+
+def test_template_gap_lists_missing_conditions_and_dated_qualifications():
+    clarification = ClarificationWriter.template(PALMYRA_C2)
+
+    assert clarification.gap == ("Bid security: Valid through 30 April 2024 not established, and the offer is qualified "
+                                 "on p.5 (p5b): validity does not cover the required date.")

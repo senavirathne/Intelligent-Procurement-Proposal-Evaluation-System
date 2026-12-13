@@ -11,6 +11,7 @@ from ippes.assessment import Finding
 from ippes.case import Bid
 from ippes.llm import ChatModel, parse_json
 from ippes.models import ModelUnavailable
+from ippes.rules import QUALIFICATION
 
 RISK_LEVELS = ("high", "medium", "low")
 
@@ -121,8 +122,10 @@ def template_gap(finding: Finding) -> str:
     if finding.missing:
         parts.append(f"{', '.join(finding.missing)} not established")
     if finding.alerts:
-        reasons = "; ".join(dict.fromkeys(f"{reason.lower()} (p.{p.page} {p.id})" for p, reason in finding.alerts))
-        parts.append(f"the offer is qualified: {reasons}")
+        where = ", ".join(dict.fromkeys(f"p.{p.page} ({p.id})" for p, _ in finding.alerts))
+        reasons = [r for _, r in finding.alerts if r != QUALIFICATION]
+        detail = f": {'; '.join(dict.fromkeys(r.lower() for r in reasons))}" if reasons else ""
+        parts.append(f"the offer is qualified on {where}{detail}")
     return f"{title}: " + ", and ".join(parts) + "."
 
 

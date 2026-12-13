@@ -19,6 +19,8 @@ def render() -> None:
     bids = {r.bid.id: r.bid.name for r in evaluation.results}
     requirements = {r.id: f"{r.id}  {r.title}" for r in evaluation.case.rubric.requirements}
     bid_ids, requirement_ids = list(bids), list(requirements)
+    if st.query_params.get("bid") in bid_ids:
+        state.select(st.query_params["bid"], st.query_params.get("requirement") if st.query_params.get("requirement") in requirement_ids else None)
     a, b = st.columns(2)
     bid_id = a.selectbox("Proposal", bid_ids, format_func=bids.get,
                          index=bid_ids.index(st.session_state.get("selected_bid", bid_ids[0]))
@@ -51,7 +53,7 @@ def render() -> None:
             st.html(f"<b>Clarification for {html.escape(bids[bid_id])}</b>&nbsp; {risk_label(clarification.risk_level)}")
             st.markdown(clarification.gap)
             for q in clarification.questions:
-                cites = f" (refers to {', '.join(q.cites)})" if q.cites else ""
+                cites = f" (refers to {', '.join(q.cites)})" if q.cites and clarification.source == "llm" else ""
                 st.markdown(f"> {q.text}{cites}")
             st.caption(f"{clarification.risk_reason} Drafted by {'DeepSeek' if clarification.source == 'llm' else 'template'}.")
 
