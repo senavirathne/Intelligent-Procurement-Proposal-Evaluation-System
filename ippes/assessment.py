@@ -29,6 +29,8 @@ class Finding:
     evidence: tuple[Evidence, ...]
     candidates: tuple[Hit, ...]
     assessor: str
+    summary: str = ""
+    ungrounded: int = 0
 
     @property
     def points(self) -> float:
