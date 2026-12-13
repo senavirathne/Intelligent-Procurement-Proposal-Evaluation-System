@@ -24,9 +24,11 @@ class ChatModel:
     def live(self) -> bool:
         return self.client is not None
 
-    def complete(self, messages: list[dict], tools: list[dict] | None = None, json_output: bool = False) -> dict:
+    def complete(self, messages: list[dict], tools: list[dict] | None = None, json_output: bool = False,
+                 max_tokens: int | None = None) -> dict:
         """Return {"content", "tool_calls"} for the conversation, from the cache when possible."""
-        request = {"model": self.model, "messages": messages, "temperature": 0, "max_tokens": self.max_tokens}
+        request = {"model": self.model, "messages": messages, "temperature": 0,
+                   "max_tokens": max_tokens or self.max_tokens}
         if tools:
             request["tools"] = tools
         if json_output:

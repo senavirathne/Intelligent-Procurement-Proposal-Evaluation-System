@@ -12,7 +12,7 @@ class ScriptedChat:
         self.requests = []
         self.live = True
 
-    def complete(self, messages, tools=None, json_output=False):
+    def complete(self, messages, tools=None, json_output=False, max_tokens=None):
         self.requests.append({"messages": list(messages), "tools": tools, "json_output": json_output})
         answer = self.reply(messages, tools)
         if answer is None:

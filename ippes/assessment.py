@@ -112,7 +112,11 @@ class RuleAssessor:
 
 def evaluate(bids, rubric: Rubric, assessor: Assessor) -> list[BidResult]:
     """Assess every bid, then order by score. Equal scores share a rank."""
-    results = [BidResult(bid=b, findings=tuple(assessor.assess_bid(b, rubric))) for b in bids]
-    results.sort(key=lambda r: (-r.score, r.bid.name))
-    ranks = competition_ranks([r.score for r in results])
-    return [BidResult(bid=r.bid, findings=r.findings, rank=k) for r, k in zip(results, ranks)]
+    return ranked([BidResult(bid=b, findings=tuple(assessor.assess_bid(b, rubric))) for b in bids])
+
+
+def ranked(results: list[BidResult]) -> list[BidResult]:
+    """Order results by score; equal scores share a rank."""
+    ordered = sorted(results, key=lambda r: (-r.score, r.bid.name))
+    ranks = competition_ranks([r.score for r in ordered])
+    return [BidResult(bid=r.bid, findings=r.findings, rank=k) for r, k in zip(ordered, ranks)]

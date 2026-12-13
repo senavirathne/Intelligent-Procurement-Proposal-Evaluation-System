@@ -12,7 +12,7 @@ from ippes.ontology import Ontology
 
 
 def main() -> int:
-    results = run_benchmark(load_case(), Ontology.load(), live=True)
+    results, _ = run_benchmark(load_case(), Ontology.load(), live=True)
     print(markdown(results))
     if results["unavailable"]:
         print("Model outputs still missing for:", ", ".join(results["unavailable"]))

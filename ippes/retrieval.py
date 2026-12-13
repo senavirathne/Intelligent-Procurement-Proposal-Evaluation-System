@@ -27,8 +27,9 @@ class Method:
     rerank: bool = False
 
 
-# The configured pipeline: BM25 with ontology expansion and dense search, fused, then re-ranked.
-PIPELINE = "hybrid+expansion+rerank"
+# The deployed pipeline: BM25 with ontology expansion and dense search, fused by RRF. Cross-encoder
+# re-ranking helped on the rubric's wording but hurt on reworded queries, so it stays optional.
+PIPELINE = "hybrid+expansion"
 
 # Each step of the ablation adds one component. "bm25+concept" is the previous JavaScript hybrid.
 METHODS = {
