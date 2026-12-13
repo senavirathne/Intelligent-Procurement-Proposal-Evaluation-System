@@ -5,3 +5,4 @@ __pycache__/
 node_modules/
 .work/
 .pytest_cache/
+static/documents/

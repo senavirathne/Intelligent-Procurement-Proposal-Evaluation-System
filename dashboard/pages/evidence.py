@@ -5,6 +5,7 @@ import streamlit as st
 
 from dashboard import state, widgets
 from dashboard.theme import grade_label, risk_label
+from ippes.case import ROOT
 
 ASSESSORS = {"llm": "Graded by the DeepSeek judge from the cited quotes.",
              "rules": "Graded by the rule checks.",
@@ -55,6 +56,11 @@ def render() -> None:
             st.caption(f"{clarification.risk_reason} Drafted by {'DeepSeek' if clarification.source == 'llm' else 'template'}.")
 
     st.subheader(f"Cited passages ({len(finding.evidence)})")
+    pdf = ROOT / "static" / "documents" / f"{bid_id}.pdf"
+    if pdf.exists() and finding.evidence:
+        pages = sorted({e.passage.page for e in finding.evidence})
+        st.caption("Open in the proposal: " + ", ".join(
+            f"[page {n}](app/static/documents/{bid_id}.pdf#page={n})" for n in pages))
     if not finding.evidence:
         st.markdown("No passage in this proposal supports any condition of the requirement. "
                     "The nearest retrieval candidates are listed below for checking.")
