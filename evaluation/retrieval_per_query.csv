@@ -1,0 +1,631 @@
+setting,method,bid,requirement,query,P@1,P@3,R@3,R@5,MRR,MAP,nDCG@3,nDCG@5
+rubric,bm25,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.3333,0.5,0.5,1.0,0.5588,0.6131,0.6131
+rubric,bm25,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.8095,0.7654,0.7654
+rubric,bm25,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.3333,0.3333,0.3333,1.0,0.4476,0.4693,0.4693
+rubric,bm25,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,saffron,E1,Document proving the firm is a lawfully constituted local business,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,bm25,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,0.0,0.0909,0.0909,0.0,0.0
+reworded,bm25,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,S4,Background checks for staff entering the bank premises,0.0,0.0,0.0,0.0,0.0833,0.0833,0.0,0.0
+reworded,bm25,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,0.0,0.3333,0.5,0.5,0.5,0.3125,0.3869,0.3869
+reworded,bm25,saffron,C1,Can the cost per person change during the contract?,1.0,0.3333,0.5,0.5,1.0,0.6429,0.6131,0.6131
+reworded,bm25,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",0.0,0.0,0.0,1.0,0.2,0.2,0.0,0.3869
+reworded,bm25,saffron,C4,Billing per training session within a week,0.0,0.3333,1.0,1.0,0.3333,0.3333,0.5,0.5
+reworded,bm25,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,E2,Which schools or training institutes have they fed over the last three years?,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,palmyra,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,E3,Proof that the caterer controls a clean food production site,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,0.0,0.0833,0.0833,0.0,0.0
+reworded,bm25,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,S3,"If we call the day before, will the food arrive?",0.0,0.3333,1.0,1.0,0.3333,0.3333,0.5,0.5
+reworded,bm25,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,S4,Background checks for staff entering the bank premises,0.0,0.0,0.0,0.0,0.0769,0.0769,0.0,0.0
+reworded,bm25,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.7255,0.7654,0.7654
+reworded,bm25,palmyra,C1,Can the cost per person change during the contract?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,palmyra,C4,Billing per training session within a week,0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,bm25,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,ember,E1,Document proving the firm is a lawfully constituted local business,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,ember,E3,Proof that the caterer controls a clean food production site,0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,bm25,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,ember,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0
+reworded,bm25,ember,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25,ember,S3,How late can an order be placed before a session?,0.0,0.0,0.0,0.0,0.1111,0.1111,0.0,0.0
+reworded,bm25,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,0.0,0.0,0.0,0.6667,0.25,0.2833,0.0,0.3836
+reworded,bm25,ember,C1,Can the cost per person change during the contract?,1.0,0.3333,0.3333,0.3333,1.0,0.4338,0.4693,0.4693
+reworded,bm25,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",0.0,0.0,0.0,0.0,0.1111,0.1111,0.0,0.0
+reworded,bm25,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.3333,0.5,0.5,1.0,0.5588,0.6131,0.6131
+rubric,bm25+concept,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.8095,0.7654,0.7654
+rubric,bm25+concept,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+concept,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.3333,0.3333,0.3333,1.0,0.4476,0.4693,0.4693
+rubric,bm25+concept,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25+concept,saffron,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25+concept,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,S4,Background checks for staff entering the bank premises,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25+concept,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.5,0.5,1.0,0.5588,0.6131,0.6131
+reworded,bm25+concept,saffron,C1,Can the cost per person change during the contract?,1.0,0.3333,0.5,0.5,1.0,0.6,0.6131,0.6131
+reworded,bm25+concept,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,saffron,C4,Billing per training session within a week,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25+concept,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,bm25+concept,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,S4,Background checks for staff entering the bank premises,0.0,0.3333,1.0,1.0,0.3333,0.3333,0.5,0.5
+reworded,bm25+concept,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.7255,0.7654,0.7654
+reworded,bm25+concept,palmyra,C1,Can the cost per person change during the contract?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,palmyra,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.3333,1.0,1.0,0.3333,0.3333,0.5,0.5
+reworded,bm25+concept,ember,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.3333,0.3333,1.0,0.5111,0.4693,0.4693
+reworded,bm25+concept,ember,C1,Can the cost per person change during the contract?,1.0,0.3333,0.3333,0.3333,1.0,0.4338,0.4693,0.4693
+reworded,bm25+concept,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+concept,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.3333,0.5,0.5,1.0,0.5588,0.6131,0.6131
+rubric,bm25+expansion,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.8095,0.7654,0.7654
+rubric,bm25+expansion,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,bm25+expansion,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.6181,0.7039,0.7039
+rubric,bm25+expansion,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,S4,Background checks for staff entering the bank premises,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.5,0.5,1.0,0.5588,0.6131,0.6131
+reworded,bm25+expansion,saffron,C1,Can the cost per person change during the contract?,1.0,0.3333,0.5,0.5,1.0,0.6,0.6131,0.6131
+reworded,bm25+expansion,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,saffron,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,S4,Background checks for staff entering the bank premises,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.8095,0.7654,0.7654
+reworded,bm25+expansion,palmyra,C1,Can the cost per person change during the contract?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,palmyra,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.3333,0.6667,1.0,0.5292,0.4693,0.6508
+reworded,bm25+expansion,ember,C1,Can the cost per person change during the contract?,1.0,0.6667,0.6667,0.6667,1.0,0.6144,0.7039,0.7039
+reworded,bm25+expansion,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,bm25+expansion,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+rubric,dense,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.0,0.0,0.5,0.2,0.2667,0.0,0.2372
+rubric,dense,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.6667,0.6667,0.6667,0.5,0.5139,0.5307,0.5307
+rubric,dense,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,dense,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.3333,0.3333,0.3333,0.5,0.3778,0.2961,0.2961
+rubric,dense,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,dense,saffron,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.3333,0.3333,0.5,0.5
+reworded,dense,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,dense,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,dense,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,S4,Background checks for staff entering the bank premises,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.5,0.5,1.0,0.6429,0.6131,0.6131
+reworded,dense,saffron,C1,Can the cost per person change during the contract?,0.0,0.6667,1.0,1.0,0.5,0.5833,0.6934,0.6934
+reworded,dense,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,saffron,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,dense,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,dense,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,dense,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,S4,Background checks for staff entering the bank premises,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.3333,0.3333,1.0,0.5694,0.4693,0.4693
+reworded,dense,palmyra,C1,Can the cost per person change during the contract?,1.0,0.6667,0.6667,1.0,1.0,0.8667,0.7654,0.9469
+reworded,dense,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,palmyra,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,S3,"If we call the day before, will the food arrive?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,dense,ember,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.6181,0.7039,0.7039
+reworded,dense,ember,C1,Can the cost per person change during the contract?,0.0,0.3333,0.3333,0.3333,0.5,0.3207,0.2961,0.2961
+reworded,dense,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,dense,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.3333,0.5,0.5,0.5,0.3611,0.3869,0.3869
+rubric,hybrid,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.7917,0.7654,0.7654
+rubric,hybrid,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.3333,0.3333,0.3333,0.5,0.3619,0.2961,0.2961
+rubric,hybrid,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,saffron,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,1.0,0.2,0.2,0.0,0.3869
+reworded,hybrid,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,S4,Background checks for staff entering the bank premises,0.0,0.0,0.0,1.0,0.2,0.2,0.0,0.3869
+reworded,hybrid,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.5,0.5,1.0,0.625,0.6131,0.6131
+reworded,hybrid,saffron,C1,Can the cost per person change during the contract?,0.0,0.6667,1.0,1.0,0.5,0.5833,0.6934,0.6934
+reworded,hybrid,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,saffron,C4,Billing per training session within a week,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,0.0,0.1667,0.1667,0.0,0.0
+reworded,hybrid,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,S4,Background checks for staff entering the bank premises,0.0,0.0,0.0,1.0,0.2,0.2,0.0,0.3869
+reworded,hybrid,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.7667,0.7654,0.7654
+reworded,hybrid,palmyra,C1,Can the cost per person change during the contract?,1.0,0.6667,0.6667,1.0,1.0,0.9167,0.7654,0.9675
+reworded,hybrid,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,palmyra,C4,Billing per training session within a week,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,ember,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,ember,E3,Proof that the caterer controls a clean food production site,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,ember,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,hybrid,ember,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid,ember,S3,How late can an order be placed before a session?,0.0,0.0,0.0,1.0,0.2,0.2,0.0,0.3869
+reworded,hybrid,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.3333,0.6667,1.0,0.5625,0.4693,0.6714
+reworded,hybrid,ember,C1,Can the cost per person change during the contract?,1.0,0.3333,0.3333,0.3333,1.0,0.4722,0.4693,0.4693
+reworded,hybrid,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",0.0,0.3333,1.0,1.0,0.3333,0.3333,0.5,0.5
+reworded,hybrid,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.3333,0.5,0.5,0.5,0.3611,0.3869,0.3869
+rubric,hybrid+expansion,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.8095,0.7654,0.7654
+rubric,hybrid+expansion,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",0.0,0.6667,0.6667,0.6667,0.5,0.4889,0.5307,0.5307
+rubric,hybrid+expansion,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,S4,Background checks for staff entering the bank premises,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.5,0.5,1.0,0.6111,0.6131,0.6131
+reworded,hybrid+expansion,saffron,C1,Can the cost per person change during the contract?,0.0,0.3333,0.5,1.0,0.5,0.5,0.3869,0.6509
+reworded,hybrid+expansion,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,saffron,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,S4,Background checks for staff entering the bank premises,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.8095,0.7654,0.7654
+reworded,hybrid+expansion,palmyra,C1,Can the cost per person change during the contract?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,palmyra,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,S1,Heated serving trays plus takeaway packs for tea breaks,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,0.6667,0.6667,1.0,0.7255,0.7654,0.7654
+reworded,hybrid+expansion,ember,C1,Can the cost per person change during the contract?,1.0,0.6667,0.6667,0.6667,1.0,0.7222,0.7654,0.7654
+reworded,hybrid+expansion,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.3333,0.5,0.5,1.0,0.6429,0.6131,0.6131
+rubric,hybrid+expansion+rerank,saffron,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,saffron,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,E2,Institutional experience Document two institutional clients over the three-year period ending 31 December 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,E4,"Public Health Inspector licence Verify that the kitchen-area Public Health Inspector certificate covers the bid closing date, 13 March 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,S2,"Supplier-owned serviceware Provide the bidder’s own tableware, serving equipment and table supplies.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,S4,Staff security clearance Obtain police clearances for deployed staff and send them to CBSL Security in advance.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,0.6667,1.0,0.7917,0.7654,0.7654
+rubric,hybrid+expansion+rerank,palmyra,C2,"Bid security Identify qualifying LKR 50,000 bid security payable to CBSL, issued by a licensed commercial bank in Sri Lanka and valid through 30 April 2024.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,C3,Audited financial statements Supply audited financial statements for three years ending December 2022 or March 2023.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,palmyra,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,ember,E1,Business registration Establish Sri Lankan business registration and identify the supporting copy.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,ember,E3,"Kitchen and hygiene evidence Identify an owned kitchen, hygiene controls, a declaration and photographic evidence.",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,ember,S1,Buffet and packed service Offer hot buffet service in chafing dishes plus meal and refreshment packs on request.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,ember,S3,One-day ordering Accept an authorised event order with one day of notice.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+rubric,hybrid+expansion+rerank,ember,C1,"Firm, tax-inclusive rates Give a flat category tariff in Sri Lankan rupees, inclusive of local taxes and fixed through 31 March 2025.",1.0,0.6667,0.6667,1.0,1.0,0.8056,0.7039,0.906
+rubric,hybrid+expansion+rerank,ember,C4,Programme invoices Issue a separate invoice for each programme within seven days of service.,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,saffron,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E2,Past contracts with two organisations between 2021 and 2023,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,saffron,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,hybrid+expansion+rerank,saffron,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,S3,"If we call the day before, will the food arrive?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,S4,Background checks for staff entering the bank premises,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,saffron,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.6667,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,C1,Can the cost per person change during the contract?,0.0,0.6667,1.0,1.0,0.5,0.5833,0.6934,0.6934
+reworded,hybrid+expansion+rerank,saffron,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,saffron,C4,Billing per training session within a week,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,palmyra,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,E2,Which schools or training institutes have they fed over the last three years?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,E2,Past contracts with two organisations between 2021 and 2023,0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,palmyra,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,E4,Has a health officer certified their cooking premises for mid-March 2024?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,E4,Food safety licence for the premises at the closing date,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,1.0,0.2,0.2,0.0,0.3869
+reworded,hybrid+expansion+rerank,palmyra,S2,"Will they bring their own plates, spoons and tablecloths?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,S2,Who supplies the dishes and linen at the event?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,S3,"If we call the day before, will the food arrive?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,palmyra,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,S4,"Are the waiters vetted by the police, and does our security team get the papers beforehand?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,S4,Background checks for staff entering the bank premises,0.0,0.0,0.0,0.0,0.1111,0.1111,0.0,0.0
+reworded,hybrid+expansion+rerank,palmyra,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C1,Can the cost per person change during the contract?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C2,"Is there a fifty thousand rupee deposit from a bank, and until when is it valid?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C2,Tender deposit instrument and its expiry,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C3,Do they have three years of accounts signed off by an auditor?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C3,Independent review of their finances for recent years,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C4,"How soon after each course do they send the bill, and is it separate for each course?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,palmyra,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,ember,E1,"Is the company legally set up in Sri Lanka, and is proof attached?",1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,ember,E1,Document proving the firm is a lawfully constituted local business,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,ember,E3,"Where do they cook, do they own that place, and is there a signed statement with pictures?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,ember,E3,Proof that the caterer controls a clean food production site,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,ember,S1,Can they serve hot self-service meals and also send lunch boxes when asked?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,ember,S1,Heated serving trays plus takeaway packs for tea breaks,0.0,0.0,0.0,1.0,0.25,0.25,0.0,0.4307
+reworded,hybrid+expansion+rerank,ember,S3,"If we call the day before, will the food arrive?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,ember,S3,How late can an order be placed before a session?,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0
+reworded,hybrid+expansion+rerank,ember,C1,Are meal prices fixed for the whole year and do they include VAT?,1.0,0.3333,0.3333,0.6667,1.0,0.5588,0.4693,0.6714
+reworded,hybrid+expansion+rerank,ember,C1,Can the cost per person change during the contract?,1.0,0.6667,0.6667,0.6667,1.0,0.7222,0.7654,0.7654
+reworded,hybrid+expansion+rerank,ember,C4,"How soon after each course do they send the bill, and is it separate for each course?",0.0,0.3333,1.0,1.0,0.5,0.5,0.6309,0.6309
+reworded,hybrid+expansion+rerank,ember,C4,Billing per training session within a week,1.0,0.3333,1.0,1.0,1.0,1.0,1.0,1.0

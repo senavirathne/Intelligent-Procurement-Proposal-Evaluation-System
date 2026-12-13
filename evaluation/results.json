@@ -1,62 +1,306 @@
 {
-  "queries": 36,
-  "positiveQueries": 30,
-  "emptyQueries": 6,
+  "models": {
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm": "deepseek-flash",
+    "pipeline": "hybrid+expansion"
+  },
   "retrieval": {
-    "bm25": {
-      "precisionAt3": 0.3444,
-      "recallAt3": 0.95,
-      "MAP": 0.9605,
-      "nDCGAt3": 0.9616
+    "rubric": {
+      "bm25": {
+        "P@1": 1.0,
+        "P@3": 0.3444,
+        "R@3": 0.95,
+        "R@5": 0.95,
+        "MRR": 1.0,
+        "MAP": 0.9605,
+        "nDCG@3": 0.9616,
+        "nDCG@5": 0.9616
+      },
+      "bm25+concept": {
+        "P@1": 1.0,
+        "P@3": 0.3444,
+        "R@3": 0.95,
+        "R@5": 0.95,
+        "MRR": 1.0,
+        "MAP": 0.9605,
+        "nDCG@3": 0.9616,
+        "nDCG@5": 0.9616
+      },
+      "bm25+expansion": {
+        "P@1": 1.0,
+        "P@3": 0.3556,
+        "R@3": 0.9611,
+        "R@5": 0.9611,
+        "MRR": 1.0,
+        "MAP": 0.9662,
+        "nDCG@3": 0.9694,
+        "nDCG@5": 0.9694
+      },
+      "dense": {
+        "P@1": 0.8667,
+        "P@3": 0.3333,
+        "R@3": 0.9333,
+        "R@5": 0.95,
+        "MRR": 0.9233,
+        "MAP": 0.9219,
+        "nDCG@3": 0.9153,
+        "nDCG@5": 0.9232
+      },
+      "hybrid": {
+        "P@1": 0.9333,
+        "P@3": 0.3444,
+        "R@3": 0.95,
+        "R@5": 0.95,
+        "MRR": 0.9667,
+        "MAP": 0.9505,
+        "nDCG@3": 0.9483,
+        "nDCG@5": 0.9483
+      },
+      "hybrid+expansion": {
+        "P@1": 0.9333,
+        "P@3": 0.3556,
+        "R@3": 0.9611,
+        "R@5": 0.9611,
+        "MRR": 0.9667,
+        "MAP": 0.9553,
+        "nDCG@3": 0.9561,
+        "nDCG@5": 0.9561
+      },
+      "hybrid+expansion+rerank": {
+        "P@1": 1.0,
+        "P@3": 0.3556,
+        "R@3": 0.9611,
+        "R@5": 0.9722,
+        "MRR": 1.0,
+        "MAP": 0.9747,
+        "nDCG@3": 0.9694,
+        "nDCG@5": 0.9762
+      }
     },
-    "hybrid": {
-      "precisionAt3": 0.3444,
-      "recallAt3": 0.95,
-      "MAP": 0.9605,
-      "nDCGAt3": 0.9616
+    "reworded": {
+      "bm25": {
+        "P@1": 0.5833,
+        "P@3": 0.2833,
+        "R@3": 0.7667,
+        "R@5": 0.8444,
+        "MRR": 0.7171,
+        "MAP": 0.6945,
+        "nDCG@3": 0.6924,
+        "nDCG@5": 0.7268
+      },
+      "bm25+concept": {
+        "P@1": 0.8833,
+        "P@3": 0.35,
+        "R@3": 0.9556,
+        "R@5": 0.9556,
+        "MRR": 0.9361,
+        "MAP": 0.8999,
+        "nDCG@3": 0.9181,
+        "nDCG@5": 0.9181
+      },
+      "bm25+expansion": {
+        "P@1": 1.0,
+        "P@3": 0.3556,
+        "R@3": 0.9611,
+        "R@5": 0.9667,
+        "MRR": 1.0,
+        "MAP": 0.9685,
+        "nDCG@3": 0.9694,
+        "nDCG@5": 0.9724
+      },
+      "dense": {
+        "P@1": 0.8333,
+        "P@3": 0.3444,
+        "R@3": 0.9417,
+        "R@5": 0.9639,
+        "MRR": 0.9097,
+        "MAP": 0.8864,
+        "nDCG@3": 0.8971,
+        "nDCG@5": 0.9073
+      },
+      "hybrid": {
+        "P@1": 0.7333,
+        "P@3": 0.3167,
+        "R@3": 0.8583,
+        "R@5": 0.9528,
+        "MRR": 0.8342,
+        "MAP": 0.8079,
+        "nDCG@3": 0.8054,
+        "nDCG@5": 0.8451
+      },
+      "hybrid+expansion": {
+        "P@1": 0.9833,
+        "P@3": 0.3611,
+        "R@3": 0.9667,
+        "R@5": 0.975,
+        "MRR": 0.9917,
+        "MAP": 0.9728,
+        "nDCG@3": 0.9716,
+        "nDCG@5": 0.976
+      },
+      "hybrid+expansion+rerank": {
+        "P@1": 0.7667,
+        "P@3": 0.35,
+        "R@3": 0.9167,
+        "R@5": 0.9722,
+        "MRR": 0.8635,
+        "MAP": 0.8529,
+        "nDCG@3": 0.8601,
+        "nDCG@5": 0.8843
+      }
     }
   },
-  "accuracy": 1,
-  "macroF1": 1,
-  "confusion": {
-    "full": {
-      "full": 17,
-      "partial": 0,
-      "absent": 0
+  "significance": {
+    "vs_bm25": {
+      "rubric": {
+        "bm25+concept": 1.0,
+        "bm25+expansion": 1.0,
+        "dense": 0.126,
+        "hybrid": 0.2471,
+        "hybrid+expansion": 1.0,
+        "hybrid+expansion+rerank": 0.4918
+      },
+      "reworded": {
+        "bm25+concept": 0.0001,
+        "bm25+expansion": 0.0001,
+        "dense": 0.0003,
+        "hybrid": 0.0001,
+        "hybrid+expansion": 0.0001,
+        "hybrid+expansion+rerank": 0.0001
+      }
     },
-    "partial": {
-      "full": 0,
-      "partial": 13,
-      "absent": 0
-    },
-    "absent": {
-      "full": 0,
-      "partial": 0,
-      "absent": 6
+    "vs_pipeline": {
+      "rubric": {
+        "bm25": 1.0,
+        "bm25+concept": 1.0,
+        "bm25+expansion": 0.4918,
+        "dense": 0.126,
+        "hybrid": 0.5003,
+        "hybrid+expansion+rerank": 0.4918
+      },
+      "reworded": {
+        "bm25": 0.0001,
+        "bm25+concept": 0.0017,
+        "bm25+expansion": 0.3631,
+        "dense": 0.0004,
+        "hybrid": 0.0001,
+        "hybrid+expansion+rerank": 0.0003
+      }
     }
   },
-  "scoreMAE": 0,
-  "concordantPairs": 3,
-  "totalPairs": 3,
-  "ranks": [
-    {
-      "id": "saffron",
-      "bid": "Saffron Table",
-      "predicted": 96,
-      "reference": 96
-    },
-    {
-      "id": "palmyra",
-      "bid": "Palmyra Kitchens",
-      "predicted": 70,
-      "reference": 70
-    },
-    {
-      "id": "ember",
-      "bid": "Ember & Grain",
-      "predicted": 28.5,
-      "reference": 28.5
-    }
+  "unavailable": [
+    "llm judge",
+    "agent"
   ],
-  "errors": []
+  "assessment": {
+    "rules": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "confusion": {
+        "full": {
+          "full": 17,
+          "partial": 0,
+          "absent": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 13,
+          "absent": 0
+        },
+        "absent": {
+          "full": 0,
+          "partial": 0,
+          "absent": 6
+        }
+      },
+      "scores": {
+        "saffron": 96.0,
+        "palmyra": 70.0,
+        "ember": 28.5
+      },
+      "reference_scores": {
+        "saffron": 96.0,
+        "palmyra": 70.0,
+        "ember": 28.5
+      },
+      "score_mae": 0.0,
+      "kendall_tau": 1.0,
+      "errors": []
+    }
+  },
+  "clarifications": {
+    "count": 19,
+    "by_source": {
+      "template": 19
+    },
+    "by_risk": {
+      "high": 5,
+      "low": 4,
+      "medium": 10
+    },
+    "questions": 19,
+    "questions_citing_the_bid": 13,
+    "questions_naming_another_bidder": 0
+  },
+  "cross_check": {
+    "runs": {
+      "saffron": {
+        "status": "unavailable",
+        "steps": 0,
+        "findings": 0
+      },
+      "palmyra": {
+        "status": "unavailable",
+        "steps": 0,
+        "findings": 0
+      },
+      "ember": {
+        "status": "unavailable",
+        "steps": 0,
+        "findings": 0
+      }
+    },
+    "agent": {
+      "findings": 0,
+      "issues_found": 0,
+      "issues": 15,
+      "recall": 0.0,
+      "findings_matching_an_issue": 0,
+      "missed": [
+        "Fuel surcharge rider overrides the fixed rate card.",
+        "Bid guarantee expires on 15 April 2024; longer validity not yet approved.",
+        "Public Health Inspector certificate expired; renewal pending at closing.",
+        "Third year covered only by unaudited management accounts.",
+        "Only one institutional client for the qualifying period.",
+        "Relies on CBS for crockery and chafing dishes.",
+        "Buffet lunches and dinners need two days' notice.",
+        "Delivery van shows a shortened trading name, not the registered entity.",
+        "Police clearances shown at the gate on the first day, not sent to CBSL Security in advance.",
+        "Rented shared kitchen; photographs only on request from the operator.",
+        "Buffet service is excluded.",
+        "Two days' notice required for every booking.",
+        "Different lunch prices within one category and a sixty-day price validity.",
+        "Lunch at LKR 610-720 is far below the other bids' LKR 1,090-1,250.",
+        "One consolidated monthly invoice instead of per-programme invoices within a week."
+      ]
+    },
+    "rules": {
+      "findings": 11,
+      "issues_found": 8,
+      "issues": 15,
+      "recall": 0.5333,
+      "findings_matching_an_issue": 11,
+      "missed": [
+        "Only one institutional client for the qualifying period.",
+        "Relies on CBS for crockery and chafing dishes.",
+        "Delivery van shows a shortened trading name, not the registered entity.",
+        "Buffet service is excluded.",
+        "Different lunch prices within one category and a sixty-day price validity.",
+        "Lunch at LKR 610-720 is far below the other bids' LKR 1,090-1,250.",
+        "One consolidated monthly invoice instead of per-programme invoices within a week."
+      ]
+    }
+  },
+  "committee_report": "template"
 }

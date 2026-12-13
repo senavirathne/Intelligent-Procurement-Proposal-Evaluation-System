@@ -1,0 +1,58 @@
+name: precompute
+
+# Runs the neural models (and DeepSeek when the secret is set), then commits their cached
+# outputs and the offline benchmark results back to the branch.
+on:
+  push:
+    branches: [main, python-rebuild]
+    paths:
+      - "ippes/**"
+      - "data/rubric.json"
+      - "data/bids.json"
+      - "data/ontology.ttl"
+      - "evaluation/judgments.json"
+      - "evaluation/query_variants.json"
+      - "requirements.txt"
+      - ".github/workflows/precompute.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precompute-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  precompute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install CPU-only PyTorch and the app
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Run every model call and cache the outputs
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          mkdir -p .ci
+          python -m ippes.precompute 2>&1 | tee .ci/precompute.log
+      - name: Replay the benchmark offline
+        if: always()
+        run: python -m ippes.evaluate --write 2>&1 | tee -a .ci/precompute.log
+      - name: Commit cached outputs and results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/model-cache evaluation .ci
+          if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+          git commit -m "Cache model outputs and benchmark results [precompute]"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

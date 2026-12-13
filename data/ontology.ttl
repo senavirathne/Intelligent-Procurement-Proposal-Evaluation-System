@@ -1,0 +1,198 @@
+@prefix cat:   <https://example.org/ippes/catering#> .
+@prefix ippes: <https://example.org/ippes/schema#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Capabilities a caterer can evidence in a proposal, organised by RFP category.
+# Each scored requirement maps to one capability through ippes:assessedBy.
+# prefLabel names the capability; all labels drive concept matching and query expansion.
+
+cat:scheme a skos:ConceptScheme ;
+    skos:prefLabel "Institutional catering procurement capabilities"@en ;
+    dct:source <https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/about/tender_sec_20240225_providing_of_catering_services_to_centre_for_banking_studies_central_bank_of_sri_lanka_e.pdf> ;
+    skos:hasTopConcept cat:Eligibility, cat:ServiceDelivery, cat:Commercial, cat:AdditionalCapability .
+
+ippes:Requirement a rdfs:Class ;
+    rdfs:label "RFP requirement"@en .
+
+ippes:assessedBy a rdf:Property ;
+    rdfs:label "assessed by requirement"@en ;
+    rdfs:comment "Links a capability to the RFP requirement that scores it."@en .
+
+# ---------- Categories ----------
+
+cat:Eligibility a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:topConceptOf cat:scheme ;
+    skos:prefLabel "Eligibility"@en ;
+    skos:definition "Evidence that the bidder is a legitimate, experienced and hygienically equipped caterer."@en .
+
+cat:ServiceDelivery a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:topConceptOf cat:scheme ;
+    skos:prefLabel "Service delivery"@en ;
+    skos:definition "How meals are prepared, served and staffed at the Centre."@en .
+
+cat:Commercial a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:topConceptOf cat:scheme ;
+    skos:prefLabel "Commercial"@en ;
+    skos:definition "Prices, guarantees, financial standing and billing."@en .
+
+cat:AdditionalCapability a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:topConceptOf cat:scheme ;
+    skos:prefLabel "Additional capability"@en ;
+    skos:definition "Capabilities vendors describe that the RFP does not score."@en .
+
+# ---------- Eligibility ----------
+
+cat:BusinessRegistration a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Eligibility ;
+    skos:prefLabel "Business registration"@en ;
+    skos:altLabel "certificate of incorporation"@en, "registered company"@en, "registrar of companies"@en,
+        "company extract"@en, "incorporated"@en, "company registration"@en ;
+    skos:definition "Legal registration of the bidding entity in Sri Lanka."@en ;
+    ippes:assessedBy "E1" .
+
+cat:InstitutionalExperience a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Eligibility ;
+    skos:prefLabel "Institutional experience"@en ;
+    skos:altLabel "institutional client"@en, "client institution"@en, "client reference"@en, "reference letter"@en,
+        "institutional catering"@en, "service history"@en, "contract history"@en, "client record"@en ;
+    skos:definition "Catering delivered to institutional clients over the qualifying period."@en ;
+    ippes:assessedBy "E2" .
+
+cat:KitchenFacilities a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Eligibility ;
+    skos:prefLabel "Kitchen facilities"@en ;
+    skos:altLabel "own kitchen"@en, "owned kitchen"@en, "kitchen ownership"@en, "production kitchen"@en, "commissary"@en,
+        "kitchen photographs"@en, "self declaration"@en, "preparation kitchen"@en, "shared kitchen"@en,
+        "rented kitchen"@en, "leased kitchen"@en, "own a kitchen"@en ;
+    skos:definition "A kitchen controlled by the bidder with hygienic preparation facilities."@en ;
+    skos:related cat:PublicHealthLicence ;
+    ippes:assessedBy "E3" .
+
+cat:PublicHealthLicence a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Eligibility ;
+    skos:prefLabel "Public health licence"@en ;
+    skos:altLabel "public health inspector"@en, "phi certificate"@en, "phi licence"@en,
+        "public health inspection"@en, "food premises certificate"@en ;
+    skos:definition "A Public Health Inspector certificate for the kitchen, valid at bid closing."@en ;
+    skos:related cat:KitchenFacilities ;
+    ippes:assessedBy "E4" .
+
+# ---------- Service delivery ----------
+
+cat:MealServiceFormats a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:ServiceDelivery ;
+    skos:prefLabel "Meal service formats"@en ;
+    skos:altLabel "buffet"@en, "chafing dishes"@en, "packed meal"@en, "meal packs"@en, "meal packets"@en,
+        "packed refreshment"@en, "refreshment packs"@en, "boxed meals"@en ;
+    skos:definition "Hot buffet service and packed meals or refreshments on request."@en ;
+    skos:related cat:Serviceware ;
+    ippes:assessedBy "S1" .
+
+cat:Serviceware a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:ServiceDelivery ;
+    skos:prefLabel "Serviceware"@en ;
+    skos:altLabel "own crockery"@en, "crockery"@en, "cutlery"@en, "table linen"@en, "tablecloth"@en,
+        "serviettes"@en, "serving stock"@en ;
+    skos:definition "Crockery, cutlery, hot dishes and table supplies brought by the caterer."@en ;
+    ippes:assessedBy "S2" .
+
+cat:OrderLeadTime a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:ServiceDelivery ;
+    skos:prefLabel "Order lead time"@en ;
+    skos:altLabel "notice"@en, "next day"@en, "lead time"@en, "event order"@en, "dispatch window"@en,
+        "minimum order time"@en, "previous day"@en ;
+    skos:definition "The shortest interval between an authorised order and service."@en ;
+    ippes:assessedBy "S3" .
+
+cat:StaffSecurityClearance a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:ServiceDelivery ;
+    skos:prefLabel "Staff security clearance"@en ;
+    skos:altLabel "police clearance"@en, "police checks"@en, "security clearance"@en, "police certificate"@en, "staff vetting"@en,
+        "security services"@en ;
+    skos:definition "Police clearance for deployed staff, sent to CBSL Security in advance."@en ;
+    skos:related cat:ServiceStaffing ;
+    ippes:assessedBy "S4" .
+
+# ---------- Commercial ----------
+
+cat:PricingTerms a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Commercial ;
+    skos:prefLabel "Pricing terms"@en ;
+    skos:altLabel "price schedule"@en, "rates"@en, "tax inclusive"@en, "local taxes"@en, "menu category"@en, "fuel surcharge"@en,
+        "price revision"@en, "price adjustment"@en, "tariff"@en ;
+    skos:definition "Flat, tax-inclusive category rates in rupees, firm for the contract period."@en ;
+    skos:related cat:ProgrammeInvoicing ;
+    ippes:assessedBy "C1" .
+
+cat:BidSecurity a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Commercial ;
+    skos:prefLabel "Bid security"@en ;
+    skos:altLabel "bid guarantee"@en, "bid bond"@en, "bank draft"@en, "tender guarantee"@en, "earnest money"@en ;
+    skos:definition "A qualifying bank instrument securing the bid until the stated expiry."@en ;
+    skos:related cat:AuditedFinancials ;
+    ippes:assessedBy "C2" .
+
+cat:AuditedFinancials a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Commercial ;
+    skos:prefLabel "Audited financial statements"@en ;
+    skos:altLabel "audited accounts"@en, "financial statements"@en, "auditor"@en, "audit opinion"@en,
+        "audited statements"@en ;
+    skos:definition "Audited statements for three years ending at an accepted date."@en ;
+    ippes:assessedBy "C3" .
+
+cat:ProgrammeInvoicing a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:Commercial ;
+    skos:prefLabel "Programme invoicing"@en ;
+    skos:altLabel "invoice"@en, "programme invoice"@en, "invoices"@en, "billing"@en, "per programme"@en, "billing cycle"@en ;
+    skos:definition "A separate invoice for each programme within one week of service."@en ;
+    skos:related cat:OrderReconciliation ;
+    ippes:assessedBy "C4" .
+
+# ---------- Additional capabilities (not scored) ----------
+
+cat:AllergenManagement a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Allergen handling"@en ;
+    skos:altLabel "allergy"@en, "allergen"@en, "special diet"@en, "cross contact"@en, "special order"@en ;
+    skos:definition "Handling of allergies, special diets and cross-contact risks."@en .
+
+cat:BatchTraceability a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Batch traceability"@en ;
+    skos:altLabel "batch slip"@en, "batch number"@en, "seal number"@en, "trace"@en, "each batch"@en ;
+    skos:definition "Tracing a served item back to its batch, cook and route."@en ;
+    skos:related cat:KitchenFacilities .
+
+cat:WasteRemoval a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Waste removal"@en ;
+    skos:altLabel "plate waste"@en, "takes all waste"@en, "sealed bins"@en, "leftover"@en ;
+    skos:definition "Clearing surplus food and waste after service."@en .
+
+cat:DeliveryLogistics a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Delivery logistics"@en ;
+    skos:altLabel "delivery bay"@en, "van"@en, "route"@en, "driver"@en, "loading"@en ;
+    skos:definition "Vehicles, routes and handover of delivered food."@en ;
+    skos:related cat:OrderLeadTime .
+
+cat:ServiceStaffing a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Service staffing"@en ;
+    skos:altLabel "steward"@en, "stewards"@en, "coordinator"@en, "supervisor"@en, "crew"@en ;
+    skos:definition "Stewards, coordinators and supervisors assigned to each service."@en .
+
+cat:OrderReconciliation a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Order reconciliation"@en ;
+    skos:altLabel "reconcile"@en, "reconciliation"@en, "amendment"@en, "headcount"@en ;
+    skos:definition "Matching ordered, delivered and billed quantities."@en .
+
+cat:CustomerFeedback a skos:Concept ;
+    skos:inScheme cat:scheme ; skos:broader cat:AdditionalCapability ;
+    skos:prefLabel "Customer feedback"@en ;
+    skos:altLabel "comment sheet"@en, "feedback"@en, "refund"@en ;
+    skos:definition "Collecting and acting on organiser feedback and disputes."@en .

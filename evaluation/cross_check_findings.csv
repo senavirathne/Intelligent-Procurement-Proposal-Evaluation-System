@@ -1,0 +1,12 @@
+bid,source,kind,severity,requirement,passages,statement
+saffron,rules,contradiction,high,S4,p4b,Staff security clearance: the offer is qualified (Qualification in the bid).
+palmyra,rules,contradiction,high,E4,p2b,Public Health Inspector licence: the offer is qualified (Qualification in the bid; Validity does not cover the required date).
+palmyra,rules,contradiction,medium,S3,p3c,One-day ordering: the offer is qualified (Qualification in the bid).
+palmyra,rules,contradiction,high,C1,p5a p6a,"Firm, tax-inclusive rates: the offer is qualified (Qualification in the bid)."
+palmyra,rules,contradiction,high,C2,p5b,Bid security: the offer is qualified (Validity does not cover the required date).
+palmyra,rules,contradiction,high,C3,p6b,Audited financial statements: the offer is qualified (Qualification in the bid).
+palmyra,rules,pending_document,medium,E4,p2b,Page 2 says a document or approval is 'pending'.
+palmyra,rules,pending_document,medium,C2,p5b,Page 5 says a document or approval is 'yet to'.
+ember,rules,contradiction,high,E3,p2a,Kitchen and hygiene evidence: the offer is qualified (Qualification in the bid).
+ember,rules,contradiction,medium,S3,p4a,One-day ordering: the offer is qualified (Qualification in the bid).
+ember,rules,pending_document,medium,E3,p2a,Page 2 says a document or approval is 'can be requested'.

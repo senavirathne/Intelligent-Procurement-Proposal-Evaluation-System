@@ -1,0 +1,20 @@
+{
+  "_about": "Issues a cross-check should surface, authored from the fictional bids. An issue counts as found when a finding for the bid cites one of its passages.",
+  "issues": [
+    {"bid": "palmyra", "passages": ["p6a"], "kind": "contradiction", "issue": "Fuel surcharge rider overrides the fixed rate card."},
+    {"bid": "palmyra", "passages": ["p5b"], "kind": "inconsistency", "issue": "Bid guarantee expires on 15 April 2024; longer validity not yet approved."},
+    {"bid": "palmyra", "passages": ["p2b"], "kind": "pending_document", "issue": "Public Health Inspector certificate expired; renewal pending at closing."},
+    {"bid": "palmyra", "passages": ["p6b"], "kind": "unsupported_claim", "issue": "Third year covered only by unaudited management accounts."},
+    {"bid": "palmyra", "passages": ["p1b"], "kind": "unsupported_claim", "issue": "Only one institutional client for the qualifying period."},
+    {"bid": "palmyra", "passages": ["p3b"], "kind": "contradiction", "issue": "Relies on CBS for crockery and chafing dishes."},
+    {"bid": "palmyra", "passages": ["p3c"], "kind": "contradiction", "issue": "Buffet lunches and dinners need two days' notice."},
+    {"bid": "palmyra", "passages": ["p1a"], "kind": "inconsistency", "issue": "Delivery van shows a shortened trading name, not the registered entity."},
+    {"bid": "saffron", "passages": ["p4b"], "kind": "contradiction", "issue": "Police clearances shown at the gate on the first day, not sent to CBSL Security in advance."},
+    {"bid": "ember", "passages": ["p2a"], "kind": "pending_document", "issue": "Rented shared kitchen; photographs only on request from the operator."},
+    {"bid": "ember", "passages": ["p3a"], "kind": "contradiction", "issue": "Buffet service is excluded."},
+    {"bid": "ember", "passages": ["p4a"], "kind": "contradiction", "issue": "Two days' notice required for every booking."},
+    {"bid": "ember", "passages": ["p5a", "p5c"], "kind": "contradiction", "issue": "Different lunch prices within one category and a sixty-day price validity."},
+    {"bid": "ember", "passages": ["p5a", "p5b"], "kind": "outlier", "issue": "Lunch at LKR 610-720 is far below the other bids' LKR 1,090-1,250."},
+    {"bid": "ember", "passages": ["p6a"], "kind": "contradiction", "issue": "One consolidated monthly invoice instead of per-programme invoices within a week."}
+  ]
+}
